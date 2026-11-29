@@ -342,7 +342,6 @@ EARLY_REDEMPTIONS = {
     '571748BA9': ('2022-11-30', 100),  # Marsh & McLennan Cos Inc; user-confirmed redemption, 2022-11 month-end proxy (exact day not supplied)
     '85205TAJ9': ('2022-11-30', 100),  # Sprint Corp; user-confirmed redemption, 2022-11 month-end proxy (exact day not supplied)
     '16412XAD7': ('2023-01-31', 100),  # Cheniere Energy Inc; user-confirmed redemption, 2023-01 month-end proxy (exact day not supplied)
-
     '81180WAT8': ('2023-06-30', 100),  # Seagate HDD Cayman; user-confirmed redemption, 2023-06 month-end proxy (exact day not supplied)
     '526057CR3': ('2023-08-31', 100),  # Lennar Corp; user-confirmed redemption, 2023-08 month-end proxy (exact day not supplied)
     '11120VAB9': ('2020-12-31', 105.133),  # Brixmor Operating Partnership LP; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
@@ -526,7 +525,6 @@ NOT_REDEEMED_EARLY = {
     '10373QAL4': 'BP Capital Markets America Inc - ineligible per manual audit',
     '867224AC1': 'Suncor Energy Inc - ineligible per manual audit',
     '37045VAW0': 'General Motors Corp - ineligible per manual audit',
-
     '035242AA4': 'Anheuser-Busch InBev Finance Inc - ineligible per manual audit',
     '035242AE6': 'Anheuser-Busch InBev Finance Inc - ineligible per manual audit',
     '19416QDY3': 'Colgate-Palmolive Co - ineligible per manual audit',
