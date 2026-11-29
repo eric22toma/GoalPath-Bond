@@ -381,6 +381,48 @@ EARLY_REDEMPTIONS = {
     '00846UAH4': ('2021-04-30', 100),  # Agilent Technologies Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
     '124857AG8': ('2021-03-31', 100),  # CBS Corp; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
     '149123BX8': ('2021-03-31', 100),  # Caterpillar Inc; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '87233QAA6': ('2021-03-31', 100),  # TC PipeLines LP; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '90265EAK6': ('2021-03-31', 100),  # UDR Inc; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '637071AJ0': ('2021-04-30', 103.72),  # NOV Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '42217KBA3': ('2021-04-30', 100),  # Welltower Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '565849AK2': ('2021-04-30', 100),  # Marathon Oil Corp; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '31620MAK2': ('2021-04-30', 100),  # Fidelity National Information Services Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '31620MAM8': ('2021-04-30', 100),  # Fidelity National Information Services Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '31620MAR7': ('2021-04-30', 100),  # Fidelity National Information Services Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '26138EAP4': ('2021-03-31', 100),  # Dr Pepper Snapple Group Inc; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '29273RAN9': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '30249UAB7': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '391164AE0': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '418056AT4': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '431282AN2': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '489170AC4': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '574599BJ4': ('2021-03-31', 100),  # Masco Corp; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '626717AF9': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '636180BK6': ('2021-03-31', 100),  # National Fuel Gas Co; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '637417AF3': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '74340XBE0': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '84756NAB5': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '92553PAM4': ('2021-03-31', 100),  # Viacom Inc; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '92553PAT9': ('2021-03-31', 100),  # Viacom Inc; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '001192AJ2': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '125509BS7': ('2021-04-30', 100),  # Cigna Holding Company; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '212015AH4': ('2021-04-30', 100),  # Continental Resources Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '219350BB0': ('2021-05-31', 100),  # user-confirmed redemption, 2021-05 month-end proxy (exact day not supplied)
+    '22003BAG1': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '22003BAH9': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '250847EG1': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '257559AH7': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '343498AA9': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '380956AF9': ('2021-04-30', 100),  # user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '571748AR3': ('2021-04-30', 100),  # Marsh & McLennan Cos Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '84345PAB8': ('2021-05-31', 100),  # user-confirmed redemption, 2021-05 month-end proxy (exact day not supplied)
+    '260543CJ0': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '26441YAW7': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '496902AJ6': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '55448QAS5': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '92343VBJ2': ('2021-05-31', 100),  # Verizon Communications Inc; user-confirmed redemption, 2021-05 month-end proxy (exact day not supplied)
+    '94973VAW7': ('2021-05-31', 100),  # user-confirmed redemption, 2021-05 month-end proxy (exact day not supplied)
+    '12189LAF8': ('2021-06-30', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied); user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -543,6 +585,23 @@ NOT_REDEEMED_EARLY = {
     '48203RAG9': 'Issuer unverified - ineligible per manual audit',
     '361448AL7': 'GATX Corp - ineligible per manual audit',
     '075887BA6': 'Becton Dickinson & Co - ineligible per manual audit',
+    '151020AJ3': 'Celgene Corp - ineligible per manual audit',
+    '205363AN4': 'Computer Sciences Corp - ineligible per manual audit',
+    '191216AZ3': 'Coca-Cola Co - ineligible per manual audit',
+    '191216BE9': 'Coca-Cola Co - ineligible per manual audit',
+    '03524BAE6': 'Issuer unverified - ineligible per manual audit',
+    '228227BD5': 'Issuer unverified - ineligible per manual audit',
+    '30219GAF5': 'Express Scripts Holding Co - ineligible per manual audit',
+    '35177PAW7': 'Issuer unverified - ineligible per manual audit',
+    '460690BH2': 'Issuer unverified - ineligible per manual audit',
+    '460690BK5': 'Issuer unverified - ineligible per manual audit',
+    '754730AD1': 'Raymond James Financial Inc - ineligible per manual audit',
+    '00105SAL6': 'Issuer unverified - ineligible per manual audit',
+    '31428XAS5': 'FedEx Corp - ineligible per manual audit',
+    '31428XAY2': 'FedEx Corp - ineligible per manual audit',
+    '31428XBC9': 'FedEx Corp - ineligible per manual audit',
+    '681919AZ9': 'Issuer unverified - ineligible per manual audit',
+    '92343VBR4': 'Verizon Communications Inc - ineligible per manual audit',
 }
 
 
