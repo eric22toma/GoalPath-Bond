@@ -343,6 +343,45 @@ EARLY_REDEMPTIONS = {
     '85205TAJ9': ('2022-11-30', 100),  # Sprint Corp; user-confirmed redemption, 2022-11 month-end proxy (exact day not supplied)
     '16412XAD7': ('2023-01-31', 100),  # Cheniere Energy Inc; user-confirmed redemption, 2023-01 month-end proxy (exact day not supplied)
 
+    '81180WAT8': ('2023-06-30', 100),  # Seagate HDD Cayman; user-confirmed redemption, 2023-06 month-end proxy (exact day not supplied)
+    '526057CR3': ('2023-08-31', 100),  # Lennar Corp; user-confirmed redemption, 2023-08 month-end proxy (exact day not supplied)
+    '11120VAB9': ('2020-08-31', 105.133),  # Brixmor Operating Partnership LP; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '502413BA4': ('2020-08-31', 100),  # L3Harris Technologies Inc; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '90265EAJ9': ('2020-12-31', 100),  # UDR Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '756109AN4': ('2021-01-31', 100),  # Realty Income Corp; user-confirmed redemption, 2021-01 month-end proxy (exact day not supplied)
+    '40414LAJ8': ('2021-02-28', 100),  # Healthpeak Properties Inc; user-confirmed redemption, 2021-02 month-end proxy (exact day not supplied)
+    '40414LAK5': ('2021-02-28', 100),  # Healthpeak Properties Inc; user-confirmed redemption, 2021-02 month-end proxy (exact day not supplied)
+    '40414LAL3': ('2021-02-28', 100),  # Healthpeak Properties Inc; user-confirmed redemption, 2021-02 month-end proxy (exact day not supplied)
+    '26884LAP4': ('2023-06-30', 100),  # EQT Corp; user-confirmed redemption, 2023-06 month-end proxy (exact day not supplied)
+    '269246BQ6': ('2023-07-31', 100),  # E*TRADE Financial Corp; user-confirmed redemption, 2023-07 month-end proxy (exact day not supplied)
+    '269246BS2': ('2023-07-31', 100),  # E*TRADE Financial Corp; user-confirmed redemption, 2023-07 month-end proxy (exact day not supplied)
+    '23317HAG7': ('2023-11-30', 100),  # DDR Corp (SITE Centers); user-confirmed redemption, 2023-11 month-end proxy (exact day not supplied)
+    '031162BM1': ('2020-12-31', 100),  # Amgen Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '086516AL5': ('2020-12-31', 100),  # Best Buy Co Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '12505BAC4': ('2020-12-31', 100),  # CBRE Services Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '125896BK5': ('2020-12-31', 100),  # CMS Energy Corporation; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '126408GZ0': ('2020-12-31', 100),  # CSX Corp; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '375558AQ6': ('2021-01-31', 100),  # Gilead Sciences Inc; user-confirmed redemption, 2021-01 month-end proxy (exact day not supplied)
+    '437076AW2': ('2021-01-31', 100),  # Home Depot Inc; user-confirmed redemption, 2021-01 month-end proxy (exact day not supplied)
+    '44107TAT3': ('2020-12-31', 100),  # Host Hotels & Resorts LP; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '460146CJ0': ('2020-12-31', 100),  # International Paper Co; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '494550BT2': ('2021-01-31', 100),  # Kinder Morgan Energy Partners LP; user-confirmed redemption, 2021-01 month-end proxy (exact day not supplied)
+    '674599BY0': ('2020-12-31', 100),  # Occidental Petroleum Corp; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '760759AP5': ('2020-12-31', 100),  # Republic Services Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '88732JAX6': ('2020-12-31', 100),  # Time Warner Cable LLC; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '48203RAJ3': ('2021-01-31', 100),  # user-confirmed redemption, 2021-01 month-end proxy (exact day not supplied)
+    '882508AY0': ('2021-02-28', 100),  # Texas Instruments Inc; user-confirmed redemption, 2021-02 month-end proxy (exact day not supplied)
+    '883556BF8': ('2021-01-31', 100),  # Thermo Fisher Scientific Inc; user-confirmed redemption, 2021-01 month-end proxy (exact day not supplied)
+    '00912XAM6': ('2021-03-31', 100),  # Air Lease Corp; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '10112RAS3': ('2021-02-28', 100),  # Boston Properties LP; user-confirmed redemption, 2021-02 month-end proxy (exact day not supplied)
+    '12189LAD3': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '126408GV9': ('2021-03-31', 100),  # CSX Corp; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '65339KAA8': ('2021-03-31', 100),  # NextEra Energy Capital Holdings Inc; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '86765BAR0': ('2021-03-31', 100),  # Sunoco Logistics Partners Operations LP (Energy Transfer); user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '958254AA2': ('2021-03-31', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '00846UAH4': ('2021-04-30', 100),  # Agilent Technologies Inc; user-confirmed redemption, 2021-04 month-end proxy (exact day not supplied)
+    '124857AG8': ('2021-03-31', 100),  # CBS Corp; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
+    '149123BX8': ('2021-03-31', 100),  # Caterpillar Inc; user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -488,6 +527,24 @@ NOT_REDEEMED_EARLY = {
     '867224AC1': 'Suncor Energy Inc - ineligible per manual audit',
     '37045VAW0': 'General Motors Corp - ineligible per manual audit',
 
+    '035242AA4': 'Anheuser-Busch InBev Finance Inc - ineligible per manual audit',
+    '035242AE6': 'Anheuser-Busch InBev Finance Inc - ineligible per manual audit',
+    '19416QDY3': 'Colgate-Palmolive Co - ineligible per manual audit',
+    '19416QDZ0': 'Colgate-Palmolive Co - ineligible per manual audit',
+    '962166BW3': 'Weyerhaeuser Co - ineligible per manual audit',
+    '26884LAB5': 'EQT Corp - ineligible per manual audit',
+    '25470DAE9': 'Discovery Communications LLC - ineligible per manual audit',
+    '74005PAY0': 'Praxair Inc - ineligible per manual audit',
+    '74005PAZ7': 'Praxair Inc - ineligible per manual audit',
+    '899896AC8': 'Tupperware Brands Corp - ineligible per manual audit',
+    '92343VCC6': 'Verizon Communications Inc - ineligible per manual audit',
+    '984121CD3': 'Xerox Corp - ineligible per manual audit',
+    '00772BAF8': 'AerCap Ireland Capital Ltd / AerCap Global Aviation Trust - ineligible per manual audit',
+    '05565QBU1': 'BP Capital Markets PLC - ineligible per manual audit',
+    '05565QCZ9': 'BP Capital Markets PLC - ineligible per manual audit',
+    '48203RAG9': 'Issuer unverified - ineligible per manual audit',
+    '361448AL7': 'GATX Corp - ineligible per manual audit',
+    '075887BA6': 'Becton Dickinson & Co - ineligible per manual audit',
 }
 
 
