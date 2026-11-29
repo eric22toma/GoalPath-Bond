@@ -422,7 +422,7 @@ EARLY_REDEMPTIONS = {
     '55448QAS5': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
     '92343VBJ2': ('2021-05-31', 100),  # Verizon Communications Inc; user-confirmed redemption, 2021-05 month-end proxy (exact day not supplied)
     '94973VAW7': ('2021-05-31', 100),  # user-confirmed redemption, 2021-05 month-end proxy (exact day not supplied)
-    '12189LAF8': ('2021-06-30', 100),  # user-confirmed redemption, 2021-03 month-end proxy (exact day not supplied); user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '12189LAF8': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
