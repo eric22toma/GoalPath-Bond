@@ -464,6 +464,54 @@ EARLY_REDEMPTIONS = {
     '655844BG2': ('2021-09-30', 100),  # user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
     '755111BX8': ('2021-08-31', 100),  # Raytheon Technologies Corp; user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
     '898813AK6': ('2021-08-31', 100),  # Tucson Electric Power Co; user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '828807CN5': ('2021-09-30', 100),  # Simon Property Group LP; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '023135AM8': ('2021-10-31', 100),  # Amazon.com Inc; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '939653AM3': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '96950FAH7': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '98462YAB6': ('2021-09-30', 100),  # Xerox Corp; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '98956PAC6': ('2021-08-31', 100),  # Zimmer Biomet Holdings Inc; user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '05348EAQ2': ('2021-09-30', 100),  # AvalonBay Communities Inc; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '136375BV3': ('2021-09-30', 100),  # Canadian National Railway Co; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '26884AAZ6': ('2021-09-30', 100),  # Equity Residential; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '690742AD3': ('2021-09-30', 100),  # user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '695156AQ2': ('2021-10-31', 100),  # user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '81618TAD2': ('2021-09-30', 100),  # Select Income REIT; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '867224AA5': ('2021-09-30', 100),  # Suncor Energy Inc; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '875484AG2': ('2021-09-30', 100),  # user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '920355AG9': ('2021-10-31', 100),  # Valspar Corp; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '931427AF5': ('2021-09-30', 100),  # Walgreens Boots Alliance Inc; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '008916AL2': ('2021-12-31', 103.99),  # Agrium Inc; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '032095AB7': ('2021-11-30', 100),  # Amphenol Corp; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '032654AH8': ('2021-10-31', 100),  # Analog Devices Inc; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '032654AJ4': ('2021-10-31', 100),  # Analog Devices Inc; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '10112RAU8': ('2021-10-31', 100),  # Boston Properties LP; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '151191AW3': ('2021-10-31', 100),  # Celulosa Arauco y Constitucion SA; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '15135UAG4': ('2021-10-31', 100),  # Cenovus Energy Inc; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '34354PAD7': ('2021-10-31', 100),  # user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '370334BM5': ('2021-10-31', 100),  # General Mills Inc; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '448055AJ2': ('2021-10-31', 100),  # Husky Energy Inc; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '55616XAF4': ('2021-10-31', 100),  # Macy's Inc; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '57772KAB7': ('2021-11-30', 103.823),  # Maxim Integrated Products Inc; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '69362BBA9': ('2021-10-31', 100),  # PSEG Power LLC; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '695114CP1': ('2021-11-30', 100),  # PacifiCorp; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '008916AP3': ('2021-12-31', 106.381),  # Agrium Inc; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '00912XAQ7': ('2021-12-31', 100),  # Air Lease Corp; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '22003BAK2': ('2021-11-30', 100),  # Corporate Office Properties LP; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '247126AJ4': ('2021-11-30', 100),  # user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '29273RAQ2': ('2021-11-30', 100),  # user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '553794AC2': ('2021-11-30', 100),  # user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '651229AM8': ('2021-11-30', 100),  # Newell Rubbermaid Inc; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '674599CC7': ('2021-12-31', 100),  # Occidental Petroleum Corp; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '682680AQ6': ('2021-11-30', 100),  # ONEOK Inc; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '74005PBA1': ('2021-11-30', 100),  # Praxair Inc; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '75886AAL2': ('2021-12-31', 100),  # Regency Energy Partners LP; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '816851AT6': ('2021-12-31', 100),  # Sempra Energy; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '816851AU3': ('2021-12-31', 100),  # Sempra Energy; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '816851AV1': ('2021-12-31', 100),  # Sempra Energy; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '816851AY5': ('2021-12-31', 100),  # Sempra Energy; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '845437BM3': ('2021-12-31', 100),  # user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '92343VBY9': ('2021-11-30', 100),  # Verizon Communications Inc; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '927804FK5': ('2021-11-30', 100),  # Virginia Electric and Power Co; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -663,6 +711,15 @@ NOT_REDEEMED_EARLY = {
     '92936MAC1': 'Issuer unverified - ineligible per manual audit',
     '298785JP2': 'European Investment Bank - ineligible per manual audit',
     '772739AL2': 'Issuer unverified - ineligible per manual audit',
+    '026874CU9': 'American International Group Inc - ineligible per manual audit',
+    '85771PAF9': 'Equinor ASA - ineligible per manual audit',
+    '02364WBD6': 'America Movil SAB de CV - ineligible per manual audit',
+    '03027XAA8': 'Issuer unverified - ineligible per manual audit',
+    '26864BAN2': 'Issuer unverified - ineligible per manual audit',
+    '460146CL5': 'International Paper Co - ineligible per manual audit',
+    '69362BAJ1': 'PSEG Power LLC - ineligible per manual audit',
+    '03835VAD8': 'Issuer unverified - ineligible per manual audit',
+    '472319AL6': 'Issuer unverified - ineligible per manual audit',
 }
 
 
