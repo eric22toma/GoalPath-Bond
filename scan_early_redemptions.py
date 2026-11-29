@@ -423,6 +423,47 @@ EARLY_REDEMPTIONS = {
     '92343VBJ2': ('2021-05-31', 100),  # Verizon Communications Inc; user-confirmed redemption, 2021-05 month-end proxy (exact day not supplied)
     '94973VAW7': ('2021-05-31', 100),  # user-confirmed redemption, 2021-05 month-end proxy (exact day not supplied)
     '12189LAF8': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '25466AAF8': ('2021-07-31', 100),  # Discover Bank; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '233331AS6': ('2021-07-31', 100),  # DTE Energy Co; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '233331AR8': ('2021-08-31', 100),  # DTE Energy Co; user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '249030AC1': ('2021-07-31', 100),  # user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '26441CAF2': ('2021-06-30', 100),  # Duke Energy Corp; user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '28370TAE9': ('2021-07-31', 100),  # user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '29250RAU0': ('2021-06-30', 100),  # Enbridge Energy Partners LP; user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '29717PAL1': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '452308AP4': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '50188FAE5': ('2021-07-31', 100),  # user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '50540RAL6': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '55448QAQ9': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '67103HAB3': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '69352PAD5': ('2021-07-31', 100),  # PPL Capital Funding Inc; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '69352PAE3': ('2021-07-31', 104.194),  # PPL Capital Funding Inc; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '69352PAF0': ('2021-07-31', 100),  # PPL Capital Funding Inc; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '69362BAY8': ('2021-06-30', 100),  # PSEG Power LLC; user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '87165BAC7': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '883203BS9': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '88732JBA5': ('2021-07-31', 100),  # Time Warner Cable LLC; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '976656CD8': ('2021-06-30', 100),  # user-confirmed redemption, 2021-06 month-end proxy (exact day not supplied)
+    '081437AH8': ('2021-07-31', 100),  # user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '219350AZ8': ('2021-07-31', 100),  # user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '457153AF1': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '457153AG9': ('2021-08-31', 101),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '655664AP5': ('2021-07-31', 100),  # user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '69351UAP8': ('2021-07-31', 100),  # user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '69352PAK9': ('2021-07-31', 100),  # PPL Capital Funding Inc; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied)
+    '835495AK8': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '92276MAZ8': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '059165ED8': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '136385AR2': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '292505AJ3': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '375558AU7': ('2021-09-30', 100),  # Gilead Sciences Inc; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '406216AZ4': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '565849AL0': ('2021-09-30', 110),  # Marathon Oil Corp; user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '571903AM5': ('2021-09-30', 100),  # user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '61945CAA1': ('2021-08-31', 100),  # user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '655844BG2': ('2021-09-30', 100),  # user-confirmed redemption, 2021-09 month-end proxy (exact day not supplied)
+    '755111BX8': ('2021-08-31', 100),  # Raytheon Technologies Corp; user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
+    '898813AK6': ('2021-08-31', 100),  # Tucson Electric Power Co; user-confirmed redemption, 2021-08 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -602,6 +643,26 @@ NOT_REDEEMED_EARLY = {
     '31428XBC9': 'FedEx Corp - ineligible per manual audit',
     '681919AZ9': 'Issuer unverified - ineligible per manual audit',
     '92343VBR4': 'Verizon Communications Inc - ineligible per manual audit',
+    '620076BC2': 'Motorola Solutions Inc - ineligible per manual audit',
+    '31572UAE6': 'Fibria Overseas Finance Ltd - ineligible per manual audit',
+    '74432QBZ7': 'Prudential Financial Inc - ineligible per manual audit',
+    '14149YAV0': 'Cardinal Health Inc - ineligible per manual audit',
+    '191216BS8': 'Coca-Cola Co - ineligible per manual audit',
+    '50540RAP7': 'Issuer unverified - ineligible per manual audit',
+    '90131HBZ7': '21st Century Fox America Inc - ineligible per manual audit',
+    '00772BAM3': 'AerCap Ireland Capital Ltd / AerCap Global Aviation Trust - ineligible per manual audit',
+    '00928QAN1': 'Issuer unverified - ineligible per manual audit',
+    '04621XAF5': 'Issuer unverified - ineligible per manual audit',
+    '05565QBZ0': 'BP Capital Markets PLC - ineligible per manual audit',
+    '25470DAF6': 'Discovery Communications LLC - ineligible per manual audit',
+    '428236BQ5': 'Issuer unverified - ineligible per manual audit',
+    '428236BV4': 'Issuer unverified - ineligible per manual audit',
+    '59156RBF4': 'Issuer unverified - ineligible per manual audit',
+    '832696AH1': 'Issuer unverified - ineligible per manual audit',
+    '87938WAR4': 'Issuer unverified - ineligible per manual audit',
+    '92936MAC1': 'Issuer unverified - ineligible per manual audit',
+    '298785JP2': 'European Investment Bank - ineligible per manual audit',
+    '772739AL2': 'Issuer unverified - ineligible per manual audit',
 }
 
 
