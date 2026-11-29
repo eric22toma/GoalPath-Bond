@@ -512,6 +512,45 @@ EARLY_REDEMPTIONS = {
     '845437BM3': ('2021-12-31', 100),  # user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
     '92343VBY9': ('2021-11-30', 100),  # Verizon Communications Inc; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
     '927804FK5': ('2021-11-30', 100),  # Virginia Electric and Power Co; user-confirmed redemption, 2021-11 month-end proxy (exact day not supplied)
+    '22966RAB2': ('2021-12-31', 100),  # CubeSmart LP; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '73755LAL1': ('2021-12-31', 106.045),  # Potash Corporation of Saskatchewan Inc; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '756109AP9': ('2021-12-31', 106.19),  # Realty Income Corp; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '767201AS5': ('2021-12-31', 100),  # Rio Tinto Finance (USA) Ltd; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '101137AN7': ('2022-03-31', 100),  # Boston Scientific Corp; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '55616XAH0': ('2022-04-30', 100),  # Macy's Inc; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '268648AN2': ('2021-10-31', 100),  # EMC Corp; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied)
+    '031162BN9': ('2021-12-31', 100),  # Amgen Inc; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '031162BX7': ('2021-12-31', 100),  # Amgen Inc; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '12189LAH4': ('2021-12-31', 100),  # Burlington Northern Santa Fe LLC; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '302491AR6': ('2021-12-31', 100),  # FMC Corp; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '44107TAU0': ('2021-12-31', 100),  # Host Hotels & Resorts LP; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '615369AB1': ('2021-12-31', 100),  # Moody's Corp; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '651639AN6': ('2021-12-31', 100),  # Newmont Goldcorp Corp; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '65339KAG5': ('2021-12-31', 100),  # NextEra Energy Capital Holdings Inc; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '754907AA1': ('2022-01-31', 100),  # user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '98310WAJ7': ('2021-12-31', 100),  # Wyndham Worldwide Corp; user-confirmed redemption, 2021-12 month-end proxy (exact day not supplied)
+    '00507UAR2': ('2022-01-31', 100),  # Allergan Funding SCS; user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '037411AZ8': ('2022-01-31', 100),  # user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '042735BD1': ('2022-02-28', 100),  # user-confirmed redemption, 2022-02 month-end proxy (exact day not supplied)
+    '053332AM4': ('2022-01-31', 100),  # user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '30231GAJ1': ('2022-01-31', 100),  # Exxon Mobil Corp; user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '337932AF4': ('2022-01-31', 100),  # FirstEnergy Corp; user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '380956AD4': ('2022-01-31', 103.45),  # Goldcorp Inc; user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '448055AK9': ('2022-02-28', 100),  # Husky Energy Inc; user-confirmed redemption, 2022-02 month-end proxy (exact day not supplied)
+    '501044CQ2': ('2022-01-31', 100),  # Kroger Co; user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '883556BM3': ('2022-02-28', 100),  # Thermo Fisher Scientific Inc; user-confirmed redemption, 2022-02 month-end proxy (exact day not supplied)
+    '96949LAA3': ('2022-01-31', 100),  # Williams Partners LP; user-confirmed redemption, 2022-01 month-end proxy (exact day not supplied)
+    '15135UAJ8': ('2022-02-28', 100),  # Cenovus Energy Inc; user-confirmed redemption, 2022-02 month-end proxy (exact day not supplied)
+    '49446RAN9': ('2022-03-31', 100),  # user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '68233JAR5': ('2022-03-31', 100),  # user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '723787AM9': ('2022-02-28', 100),  # Pioneer Natural Resources Company; user-confirmed redemption, 2022-02 month-end proxy (exact day not supplied)
+    '72650RAZ5': ('2022-02-28', 100),  # Plains All American Pipeline LP; user-confirmed redemption, 2022-02 month-end proxy (exact day not supplied)
+    '00751YAC0': ('2022-04-30', 100),  # Advance Auto Parts Inc; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '124857AM5': ('2022-03-31', 100),  # CBS Corp; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '151020AS3': ('2022-04-30', 100),  # Celgene Corp; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '250847EJ5': ('2022-03-31', 100),  # Detroit Edison Co; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '30161MAL7': ('2022-03-31', 100),  # Exelon Generation Co LLC; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '402524AE2': ('2022-03-31', 100),  # user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -720,6 +759,19 @@ NOT_REDEEMED_EARLY = {
     '69362BAJ1': 'PSEG Power LLC - ineligible per manual audit',
     '03835VAD8': 'Issuer unverified - ineligible per manual audit',
     '472319AL6': 'Issuer unverified - ineligible per manual audit',
+    '822582AS1': 'Shell International Finance BV - ineligible per manual audit',
+    '822582AV4': 'Shell International Finance BV - ineligible per manual audit',
+    '822582AX0': 'Shell International Finance BV - ineligible per manual audit',
+    '101137AQ0': 'Boston Scientific Corp - ineligible per manual audit',
+    '101137AR8': 'Boston Scientific Corp - ineligible per manual audit',
+    '404121AF2': 'HCA Inc - ineligible per manual audit',
+    '20030NBJ9': 'Comcast Corp - ineligible per manual audit',
+    '74164MAA6': 'Primerica Inc - ineligible per manual audit',
+    '373334JX0': 'Georgia Power Co - ineligible per manual audit',
+    '12572QAE5': 'CME Group Inc - ineligible per manual audit',
+    '134429AY5': 'Campbell Soup Co - ineligible per manual audit',
+    '14987BAE3': 'Issuer unverified - ineligible per manual audit',
+    '361448AN3': 'GATX Corp - ineligible per manual audit',
 }
 
 
