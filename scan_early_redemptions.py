@@ -345,8 +345,8 @@ EARLY_REDEMPTIONS = {
 
     '81180WAT8': ('2023-06-30', 100),  # Seagate HDD Cayman; user-confirmed redemption, 2023-06 month-end proxy (exact day not supplied)
     '526057CR3': ('2023-08-31', 100),  # Lennar Corp; user-confirmed redemption, 2023-08 month-end proxy (exact day not supplied)
-    '11120VAB9': ('2020-08-31', 105.133),  # Brixmor Operating Partnership LP; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
-    '502413BA4': ('2020-08-31', 100),  # L3Harris Technologies Inc; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '11120VAB9': ('2020-12-31', 105.133),  # Brixmor Operating Partnership LP; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '502413BA4': ('2020-12-31', 100),  # L3Harris Technologies Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
     '90265EAJ9': ('2020-12-31', 100),  # UDR Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
     '756109AN4': ('2021-01-31', 100),  # Realty Income Corp; user-confirmed redemption, 2021-01 month-end proxy (exact day not supplied)
     '40414LAJ8': ('2021-02-28', 100),  # Healthpeak Properties Inc; user-confirmed redemption, 2021-02 month-end proxy (exact day not supplied)
