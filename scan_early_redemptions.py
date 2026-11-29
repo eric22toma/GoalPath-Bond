@@ -551,6 +551,49 @@ EARLY_REDEMPTIONS = {
     '250847EJ5': ('2022-03-31', 100),  # Detroit Edison Co; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
     '30161MAL7': ('2022-03-31', 100),  # Exelon Generation Co LLC; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
     '402524AE2': ('2022-03-31', 100),  # user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '902494AT0': ('2022-03-31', 100),  # Tyson Foods Inc; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '00206RCM2': ('2022-04-30', 100),  # AT&T Inc; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '00206RBN1': ('2022-05-31', 100),  # AT&T Inc; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '00206RCE0': ('2022-05-31', 100),  # AT&T Inc; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '00206RCN0': ('2022-05-31', 100),  # AT&T Inc; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '55616XAK3': ('2022-04-30', 100),  # Macy's Inc; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '55616XAL1': ('2022-04-30', 100),  # Macy's Inc; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '772739AQ1': ('2022-03-31', 100),  # WestRock Co; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '631103AF5': ('2022-04-30', 100),  # Nasdaq Inc; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '539830BE8': ('2022-05-31', 100),  # Lockheed Martin Corp; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '539830BG3': ('2022-05-31', 100),  # Lockheed Martin Corp; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '78409VAD6': ('2022-04-30', 100),  # S&P Global Inc; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '44106MAQ5': ('2022-06-30', 100),  # Hospitality Properties Trust (Service Properties Trust); user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '92553PAX0': ('2022-03-31', 100),  # Viacom Inc; user-confirmed redemption, 2022-03 month-end proxy (exact day not supplied)
+    '958254AB0': ('2022-04-30', 100),  # Western Gas Partners LP; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '00846UAJ0': ('2022-05-31', 101.5),  # Agilent Technologies Inc; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '093662AE4': ('2022-05-31', 100),  # Block Financial LLC; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '124857AP8': ('2022-04-30', 100),  # CBS Corp; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '17252MAL4': ('2022-05-31', 100),  # Cintas Corp; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '278642AE3': ('2022-04-30', 100),  # eBay Inc; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '437076BG6': ('2022-05-31', 100),  # Home Depot Inc; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '670346AM7': ('2022-04-30', 100),  # Nucor Corp; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '745310AF9': ('2022-04-30', 100),  # user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '907818DK1': ('2022-04-30', 100),  # Union Pacific Corp; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied)
+    '126650CK4': ('2022-05-31', 100),  # CVS Health Corp; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '166764AH3': ('2022-05-31', 104.18),  # Chevron Corp; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '26441CAJ4': ('2022-05-31', 100),  # Duke Energy Corp; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '494550BL9': ('2022-06-30', 100),  # Kinder Morgan Energy Partners LP; user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '665772CH0': ('2022-05-31', 100),  # user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '713448CX4': ('2022-05-31', 100),  # PepsiCo Inc; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '714294AD7': ('2022-05-31', 100),  # Perrigo Co; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '74005PBB9': ('2022-05-31', 100),  # Praxair Inc; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '744448CF6': ('2022-06-30', 100),  # Public Service Co of Colorado; user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '960413AF9': ('2022-05-31', 100),  # Westlake Corp; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '96950FAJ3': ('2022-05-31', 100),  # Williams Partners LP; user-confirmed redemption, 2022-05 month-end proxy (exact day not supplied)
+    '012725AC1': ('2022-06-30', 100),  # Albemarle Corp; user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '059165EE6': ('2022-07-31', 100),  # Banco Santander SA; user-confirmed redemption, 2022-07 month-end proxy (exact day not supplied)
+    '12189LAL5': ('2022-06-30', 100),  # Burlington Northern Santa Fe LLC; user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '189054AU3': ('2022-06-30', 100),  # Clorox Co; user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '30212PAJ4': ('2022-06-30', 100),  # user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '337738AM0': ('2022-07-31', 100),  # Schlumberger Finance BV; user-confirmed redemption, 2022-07 month-end proxy (exact day not supplied)
+    '375558BC6': ('2022-07-31', 100),  # Gilead Sciences Inc; user-confirmed redemption, 2022-07 month-end proxy (exact day not supplied)
+    '571903AK9': ('2022-06-30', 100),  # Marsh & McLennan Cos Inc; user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -772,6 +815,20 @@ NOT_REDEEMED_EARLY = {
     '134429AY5': 'Campbell Soup Co - ineligible per manual audit',
     '14987BAE3': 'Issuer unverified - ineligible per manual audit',
     '361448AN3': 'GATX Corp - ineligible per manual audit',
+    '46132FAA8': 'Invesco Finance PLC - ineligible per manual audit',
+    '05565QCD8': 'BP Capital Markets PLC - ineligible per manual audit',
+    '05565QCJ5': 'BP Capital Markets PLC - ineligible per manual audit',
+    '05565QCP1': 'BP Capital Markets PLC - ineligible per manual audit',
+    '05565QCS5': 'BP Capital Markets PLC - ineligible per manual audit',
+    '05565QDA3': 'BP Capital Markets PLC - ineligible per manual audit',
+    '45866FAA2': 'Intercontinental Exchange Inc - ineligible per manual audit',
+    '577778CR7': 'Mattel Inc - ineligible per manual audit',
+    '651587AF4': 'Newmont Mining Corp - ineligible per manual audit',
+    '00772BAP6': 'AerCap Ireland Capital Ltd / AerCap Global Aviation Trust - ineligible per manual audit',
+    '466313AG8': 'Issuer unverified - ineligible per manual audit',
+    '053807AR4': 'Avnet Inc - ineligible per manual audit',
+    '21036PAL2': 'Constellation Brands Inc - ineligible per manual audit',
+    '585055BS4': 'Medtronic Inc - ineligible per manual audit',
 }
 
 
