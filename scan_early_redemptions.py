@@ -626,6 +626,50 @@ EARLY_REDEMPTIONS = {
     '615369AC9': ('2023-09-30', 100),  # Moody's Corp; user-confirmed redemption, 2023-09 month-end proxy (exact day not supplied)
     '29273RBB4': ('2023-11-30', 100),  # user-confirmed redemption, 2023-11 month-end proxy (exact day not supplied)
     '675232AA0': ('2023-11-30', 100),  # user-confirmed redemption, 2023-11 month-end proxy (exact day not supplied)
+    '42225UAB0': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '72925PAD7': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '78409VAK0': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '65473QBA0': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '210518CT1': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '74340XAW1': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '585055AZ9': ('2020-10-31', 100),  # Medtronic Inc; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '585055BC9': ('2020-10-31', 100.15),  # Medtronic Inc; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '210371AL4': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '421946AH7': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '594918BG8': ('2020-10-31', 100),  # Microsoft Corp; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '63307A2G9': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '844741BB3': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '98978VAJ2': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '15189WAG5': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '22003BAJ5': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '22303QAN0': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '67103HAA5': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '743263AR6': ('2020-10-31', 100),  # user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '037411AX3': ('2020-11-30', 100.50),  # Apache Corp; user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
+    '118230AJ0': ('2020-11-30', 100),  # user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
+    '552081AD3': ('2020-11-30', 100),  # user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
+    '72650RAY8': ('2020-11-30', 100),  # user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
+    '907818DG0': ('2020-11-30', 100),  # Union Pacific Corp; user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
+    '854502AC5': ('2020-12-31', 100),  # Stanley Black & Decker Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '009363AM4': ('2020-12-31', 100),  # user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '009363AQ5': ('2020-12-31', 100),  # user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '29717PAJ6': ('2020-12-31', 100),  # user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '58155QAD5': ('2020-12-31', 100),  # user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '62944TAE5': ('2022-06-30', 100),  # user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '693304AP2': ('2022-06-30', 100),  # user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '94106LAY5': ('2022-06-30', 100),  # Waste Management Inc; user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '942683AF0': ('2022-07-31', 100),  # user-confirmed redemption, 2022-07 month-end proxy (exact day not supplied)
+    '68268NAJ2': ('2022-07-31', 100),  # user-confirmed redemption, 2022-07 month-end proxy (exact day not supplied)
+    '008117AP8': ('2022-08-31', 100),  # user-confirmed redemption, 2022-08 month-end proxy (exact day not supplied)
+    '024836AB4': ('2022-08-31', 100),  # American Campus Communities Operating Partnership LP; user-confirmed redemption, 2022-08 month-end proxy (exact day not supplied)
+    '26884ABA0': ('2022-08-31', 100),  # user-confirmed redemption, 2022-08 month-end proxy (exact day not supplied)
+    '75886AAQ1': ('2022-08-31', 100),  # user-confirmed redemption, 2022-08 month-end proxy (exact day not supplied)
+    '776696AE6': ('2022-08-31', 100),  # user-confirmed redemption, 2022-08 month-end proxy (exact day not supplied)
+    '75625AAD6': ('2022-09-30', 100),  # user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '00287YAP4': ('2022-09-30', 100),  # AbbVie Inc; user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '126650BZ2': ('2022-09-30', 100),  # CVS Health Corp; user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '166764AB6': ('2022-09-30', 100),  # Chevron Corp; user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '594918BH6': ('2022-09-30', 100),  # Microsoft Corp; user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -890,6 +934,34 @@ NOT_REDEEMED_EARLY = {
     '279158AC3': 'Issuer unverified - ineligible per manual audit (not callable/DNE)',
     '29082HAA0': 'Embraer Netherlands Finance - ineligible per manual audit (not callable/DNE)',
     '29365PAP7': 'Issuer unverified - ineligible per manual audit (not callable/DNE)',
+    '620076BB4': 'Issuer unverified - ineligible per manual audit',
+    '585055BR6': 'Medtronic Inc - ineligible per manual audit',
+    '854502AD3': 'Stanley Black & Decker Inc - ineligible per manual audit',
+    '717081DS9': 'Pfizer Inc - ineligible per manual audit',
+    '98420EAC9': 'XL Group / XLIT - ineligible per manual audit',
+    '191216AV2': 'Coca-Cola Co - ineligible per manual audit',
+    '075887AW9': 'Issuer unverified - ineligible per manual audit',
+    '126117AR1': 'Issuer unverified - ineligible per manual audit',
+    '20030NBD2': 'Comcast Corp - ineligible per manual audit',
+    '20030NBF7': 'Comcast Corp - ineligible per manual audit',
+    '278865AL4': 'Issuer unverified - ineligible per manual audit',
+    '63946BAH3': 'Issuer unverified - ineligible per manual audit',
+    '747262AH6': 'Issuer unverified - ineligible per manual audit (not callable/DNE)',
+    '760761AD8': 'Issuer unverified - ineligible per manual audit',
+    '59151KAG3': 'Issuer unverified - ineligible per manual audit',
+    '12505JAA1': 'CBL & Associates - ineligible per manual audit (not callable/DNE)',
+    '12505JAB9': 'CBL & Associates - ineligible per manual audit (not callable/DNE)',
+    '472319AH5': 'Issuer unverified - ineligible per manual audit',
+    '690732AD4': 'Issuer unverified - ineligible per manual audit',
+    '74834LAS9': 'Issuer unverified - ineligible per manual audit',
+    '761713BF2': 'Issuer unverified - ineligible per manual audit',
+    '001055AL6': 'Issuer unverified - ineligible per manual audit',
+    '577778CB7': 'Issuer unverified - ineligible per manual audit',
+    '651290AQ1': 'Issuer unverified - ineligible per manual audit',
+    '931422AH2': 'Issuer unverified - ineligible per manual audit',
+    '09062XAE3': 'Issuer unverified - ineligible per manual audit',
+    '71343PAC5': 'Issuer unverified - ineligible per manual audit',
+    '021441AF7': 'Issuer unverified - ineligible per manual audit',
 }
 
 
