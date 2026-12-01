@@ -800,6 +800,42 @@ EARLY_REDEMPTIONS = {
     '235851AP7': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
     '023135AL0': ('2019-11-30', 100),  # Amazon.com Inc; user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
     '057224BC0': ('2019-11-30', 102.53),  # user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
+    '002824BK5': ('2019-02-28', 100.113),  # Abbott Laboratories; user-confirmed redemption, 2019-02 month-end proxy (exact day not supplied)
+    '22160KAJ4': ('2020-05-31', 100),  # Costco Wholesale Corp; user-confirmed redemption, 2020-05 month-end proxy (exact day not supplied)
+    '00206RCR1': ('2020-06-30', 100),  # AT&T Inc; user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '00206RCZ3': ('2020-06-30', 100),  # AT&T Inc; user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '20030NBV2': ('2020-06-30', 100),  # Comcast Corp; user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '615369AN5': ('2020-06-30', 100),  # Moody's Corp; user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '71429MAA3': ('2020-07-31', 100),  # Perrigo Finance Unlimited Co; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '00206RDN9': ('2020-07-31', 100),  # AT&T Inc; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '22822VAA9': ('2020-07-31', 100),  # Crown Castle International Corp; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '22822VAD3': ('2020-07-31', 100),  # Crown Castle International Corp; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '94106LBF5': ('2020-07-31', 101),  # Waste Management Inc; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '94106LBG3': ('2020-07-31', 101),  # Waste Management Inc; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '94106LBH1': ('2020-07-31', 101),  # Waste Management Inc; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '94106LBJ7': ('2020-07-31', 101),  # Waste Management Inc; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '03027XAH3': ('2020-07-31', 100),  # American Tower Corp; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '302445AD3': ('2020-08-31', 100),  # FLIR Systems Inc; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '46623EKG3': ('2020-08-31', 100),  # JPMorgan Chase & Co; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '65473PAF2': ('2020-08-31', 100),  # NiSource Inc; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '00507VAL3': ('2020-09-30', 100),  # Activision Blizzard Inc; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '42824CAG4': ('2020-09-30', 100),  # Hewlett Packard Enterprise Co; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '00507VAH2': ('2020-09-30', 100),  # Activision Blizzard Inc; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '00206RCS9': ('2020-09-30', 100),  # AT&T Inc; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '574599BK1': ('2020-09-30', 100),  # Masco Corp; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '20605PAG6': ('2020-09-30', 103.281),  # Concho Resources Inc; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '039483BP6': ('2020-09-30', 100),  # Archer Daniels Midland Co; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '20030NBR1': ('2020-09-30', 100),  # Comcast Corp; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '615369AG0': ('2020-09-30', 100),  # Moody's Corp; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '56585AAZ5': ('2020-10-31', 100),  # Marathon Petroleum Corp; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied); dataset last observed 2020-08, earlier exit remains unexplained
+    '46625HRT9': ('2020-10-31', 100),  # JPMorgan Chase & Co; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '50077LAJ5': ('2020-10-31', 100),  # Kraft Heinz Foods Co; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
+    '023608AF9': ('2020-10-31', 100),  # Ameren Corp; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied); dataset last observed 2016-12, earlier exit remains unexplained
+    '34959JAF5': ('2020-11-30', 100),  # Fortive Corp; user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
+    '38145GAG5': ('2020-11-30', 100),  # Goldman Sachs Group Inc; user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
+    '609207AQ8': ('2020-12-31', 100),  # Mondelez International Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '98389BAT7': ('2020-12-31', 100),  # Xcel Energy Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
+    '25470DBA6': ('2021-07-31', 100),  # Discovery Communications LLC; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied); dataset last observed 2020-05, earlier exit remains unexplained
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -1259,6 +1295,46 @@ NOT_REDEEMED_EARLY = {
     '48203RAF1': 'Issuer unverified - ineligible per manual audit',
     '487836BC1': 'Issuer unverified - ineligible per manual audit',
     '713448BN7': 'PepsiCo Inc - ineligible per manual audit',
+    '00206RHL9': 'AT&T Inc - ineligible per manual audit',
+    '00206RDB5': 'AT&T Inc - ineligible per manual audit',
+    '00206RHM7': 'AT&T Inc - ineligible per manual audit',
+    '191216BY5': 'Coca-Cola Co - ineligible per manual audit',
+    '191216CF5': 'Coca-Cola Co - ineligible per manual audit',
+    '92939UAA4': 'WEC Energy Group Inc - ineligible per manual audit',
+    '92939UAB2': 'WEC Energy Group Inc - ineligible per manual audit',
+    '717081DX8': 'Pfizer Inc - ineligible per manual audit',
+    '50077LAR7': 'Kraft Heinz Foods Co - ineligible per manual audit',
+    '913017DA4': 'United Technologies Corp - ineligible per manual audit',
+    '928563AA3': 'VMware Inc - ineligible per manual audit',
+    '723484AG6': 'Pinnacle West Capital Corp - ineligible per manual audit',
+    '92343VDW1': 'Verizon Communications Inc - ineligible per manual audit',
+    '032654AR6': 'Analog Devices Inc - ineligible per manual audit',
+    '205887BZ4': 'Conagra Brands Inc - ineligible per manual audit',
+    '377373AE5': 'GlaxoSmithKline Capital PLC - ineligible per manual audit',
+    '742718FF1': 'Procter & Gamble Co - ineligible per manual audit',
+    '904764AT4': 'Unilever Capital Corp - ineligible per manual audit',
+    '023608AG7': 'Ameren Corp - ineligible per manual audit',
+    '02361DAL4': 'Issuer unverified - ineligible per manual audit',
+    '02361DAM2': 'Issuer unverified - ineligible per manual audit',
+    '02361DAN0': 'Issuer unverified - ineligible per manual audit',
+    '02361DAP5': 'Issuer unverified - ineligible per manual audit',
+    '02361DAQ3': 'Issuer unverified - ineligible per manual audit',
+    '12505JAD5': 'CBL & Associates Ltd Partnership - ineligible per manual audit (DNE)',
+    '30254WAE9': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '676167BQ1': 'Oesterreichische Kontrollbank AG - ineligible per manual audit (DNE)',
+    '676167BS7': 'Oesterreichische Kontrollbank AG - ineligible per manual audit (DNE)',
+    '65562QBA2': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BC2': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '471048AX6': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BA6': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BG3': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BN8': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BS7': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154AW9': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BH1': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BK4': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BT5': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '302154BV0': 'Issuer unverified - ineligible per manual audit (DNE)',
 }
 
 
