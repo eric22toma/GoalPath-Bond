@@ -708,6 +708,53 @@ EARLY_REDEMPTIONS = {
     '29717PAD9': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
     '871829AX5': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
     '00751YAB2': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '655044AF2': ('2019-10-31', 100),  # Noble Energy Inc; user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '828807CF2': ('2019-10-31', 100),  # Simon Property Group LP; user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '828807CG0': ('2019-10-31', 100),  # Simon Property Group LP; user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '883556AZ5': ('2019-10-31', 100),  # Thermo Fisher Scientific Inc; user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '264411AD1': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '44107TAS5': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '53117CAM4': ('2019-10-31', 100),  # Liberty Property Trust; user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '714046AE9': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '718549AA6': ('2019-10-31', 100.15),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '90265EAG5': ('2019-11-30', 100),  # UDR Inc; user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
+    '260543CF8': ('2019-11-30', 100),  # Dow Chemical Co; user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
+    '337158AF6': ('2019-11-30', 100),  # user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
+    '40414LAP4': ('2019-11-30', 100),  # HCP Inc / Healthpeak Properties; user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
+    '009363AP7': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '260003AJ7': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '26884AAY9': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '29250RAV8': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '413875AQ8': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '460146CG6': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '695156AP4': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '78409VAJ3': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '98389BAM2': ('2019-12-31', 100),  # user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '31620MAP1': ('2020-01-31', 100),  # Fidelity National Information Services Inc; user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '31620MAQ9': ('2020-01-31', 100),  # Fidelity National Information Services Inc; user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '758202AK1': ('2020-01-31', 100),  # RELX Capital Inc; user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '81618TAB6': ('2020-01-31', 100),  # user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '884903BK0': ('2020-01-31', 103.441),  # user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '024836AC2': ('2020-01-31', 100),  # American Campus Communities Operating Partnership LP; user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '74834LAW0': ('2020-01-31', 100),  # user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '756109AL8': ('2020-01-31', 100),  # user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '912920AC9': ('2020-01-31', 100),  # user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '912920AG0': ('2020-01-31', 100),  # user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '19122TAE9': ('2020-02-29', 100),  # user-confirmed redemption, 2020-02 month-end proxy (exact day not supplied)
+    '19122TAB5': ('2020-02-29', 100),  # user-confirmed redemption, 2020-02 month-end proxy (exact day not supplied)
+    '29273RAX7': ('2020-02-29', 100),  # user-confirmed redemption, 2020-02 month-end proxy (exact day not supplied)
+    '53117CAR3': ('2020-02-29', 100),  # Liberty Property Trust; user-confirmed redemption, 2020-02 month-end proxy (exact day not supplied)
+    '75886AAK4': ('2020-02-29', 100),  # user-confirmed redemption, 2020-02 month-end proxy (exact day not supplied)
+    '031162BG4': ('2020-03-31', 100),  # Amgen Inc; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '26441YAV9': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '482480AD2': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '53117CAN2': ('2020-03-31', 100),  # Liberty Property Trust; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '53117CAQ5': ('2020-03-31', 100),  # Liberty Property Trust; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '918204AV0': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '939648AB7': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '05348EAP4': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '05348EAS8': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '125509BP3': ('2020-03-31', 100),  # Cigna; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -1036,6 +1083,33 @@ NOT_REDEEMED_EARLY = {
     '00772BAQ4': 'Issuer unverified - ineligible per manual audit',
     '466313AF0': 'Issuer unverified - ineligible per manual audit',
     '902748AA0': 'Issuer unverified - ineligible per manual audit',
+    '570535AJ3': 'Markel Corp - ineligible per manual audit',
+    '883556AX0': 'Thermo Fisher Scientific Inc - ineligible per manual audit',
+    '883556BH4': 'Thermo Fisher Scientific Inc - ineligible per manual audit',
+    '959802AL3': 'Western Union Co - ineligible per manual audit',
+    '615369AA3': 'Moody's Corp - ineligible per manual audit',
+    '031162BD1': 'Amgen Inc - ineligible per manual audit',
+    '03938LAX2': 'ArcelorMittal - ineligible per manual audit',
+    '33582VAB4': 'Issuer unverified - ineligible per manual audit',
+    '53217VAC3': 'Issuer unverified - ineligible per manual audit',
+    '59151KAH1': 'Issuer unverified - ineligible per manual audit',
+    '696429AC3': 'Issuer unverified - ineligible per manual audit',
+    '219350AU9': 'Issuer unverified - ineligible per manual audit',
+    '29250RAS5': 'Issuer unverified - ineligible per manual audit',
+    '50540RAR3': 'Laboratory Corp of America Holdings - ineligible per manual audit',
+    '574599BG0': 'Issuer unverified - ineligible per manual audit',
+    '577081AT9': 'Issuer unverified - ineligible per manual audit',
+    '58405UAG7': 'Issuer unverified - ineligible per manual audit',
+    '655664AN0': 'Issuer unverified - ineligible per manual audit',
+    '91911TAM5': 'Vale Overseas Ltd - ineligible per manual audit',
+    '92936MAB3': 'Issuer unverified - ineligible per manual audit',
+    '001055AJ1': 'Issuer unverified - ineligible per manual audit',
+    '017175AB6': 'Issuer unverified - ineligible per manual audit',
+    '029912BE1': 'Issuer unverified - ineligible per manual audit',
+    '067901AL2': 'Issuer unverified - ineligible per manual audit',
+    '134429AW9': 'Issuer unverified - ineligible per manual audit',
+    '87612EAV8': 'Issuer unverified - ineligible per manual audit',
+    '459200HA2': 'Issuer unverified - ineligible per manual audit',
 }
 
 
