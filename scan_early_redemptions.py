@@ -670,6 +670,44 @@ EARLY_REDEMPTIONS = {
     '126650BZ2': ('2022-09-30', 100),  # CVS Health Corp; user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
     '166764AB6': ('2022-09-30', 100),  # Chevron Corp; user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
     '594918BH6': ('2022-09-30', 100),  # Microsoft Corp; user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '260543CH4': ('2020-03-31', 100),  # Dow Chemical Co; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '23317HAA0': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '521865AX3': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '637417AE6': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '80589MAD4': ('2020-03-31', 100),  # SCANA Corp; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '80589MAE2': ('2020-03-31', 100),  # SCANA Corp; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '939653AL5': ('2020-04-30', 100),  # user-confirmed redemption, 2020-04 month-end proxy (exact day not supplied)
+    '72925PAC9': ('2020-05-31', 100),  # Plum Creek Timberlands LP; user-confirmed redemption, 2020-05 month-end proxy (exact day not supplied)
+    '124857AE3': ('2020-05-31', 100),  # CBS Corp; user-confirmed redemption, 2020-05 month-end proxy (exact day not supplied)
+    '364760AK4': ('2020-06-30', 100),  # Gap Inc; user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '45866FAC8': ('2020-06-30', 100),  # Intercontinental Exchange Inc; user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '12189LAB7': ('2020-06-30', 100),  # Burlington Northern Santa Fe LLC; user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '785592AE6': ('2020-06-30', 100),  # user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '03073EAJ4': ('2020-06-30', 100),  # user-confirmed redemption, 2020-06 month-end proxy (exact day not supplied)
+    '29444UAQ9': ('2020-07-31', 100),  # Equinix Inc; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '828807CU9': ('2020-07-31', 100),  # Simon Property Group LP; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '30161MAH6': ('2020-07-31', 100),  # user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '665772CM9': ('2020-07-31', 100),  # user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '714295AB8': ('2020-07-31', 100),  # user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '278642AC7': ('2020-07-31', 100),  # eBay Inc; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '40414LAG4': ('2020-07-31', 100),  # user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '571903AL7': ('2020-07-31', 100),  # Marsh & McLennan Cos Inc; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '64110DAE4': ('2020-07-31', 100),  # user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '744448CD1': ('2020-07-31', 100),  # Public Service Co of Colorado; user-confirmed redemption, 2020-07 month-end proxy (exact day not supplied)
+    '278642AK9': ('2020-08-31', 100),  # eBay Inc; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '25389JAK2': ('2020-08-31', 100),  # user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '25389JAL0': ('2020-08-31', 100),  # user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '491674BE6': ('2020-08-31', 100),  # user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '50188FAD7': ('2020-08-31', 100),  # user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '78355HKA6': ('2020-08-31', 100),  # user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '49446RAL3': ('2020-08-31', 101.48),  # user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '50540RAJ1': ('2020-08-31', 100),  # Laboratory Corp of America Holdings; user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '96950FAG9': ('2020-08-31', 100),  # user-confirmed redemption, 2020-08 month-end proxy (exact day not supplied)
+    '015271AD1': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '294752AH3': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '29717PAD9': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '871829AX5': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
+    '00751YAB2': ('2020-09-30', 100),  # user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -962,6 +1000,42 @@ NOT_REDEEMED_EARLY = {
     '09062XAE3': 'Issuer unverified - ineligible per manual audit',
     '71343PAC5': 'Issuer unverified - ineligible per manual audit',
     '021441AF7': 'Issuer unverified - ineligible per manual audit',
+    '053807AQ6': 'Avnet Inc - ineligible per manual audit',
+    '00206RAX0': 'AT&T Inc - ineligible per manual audit',
+    '00206RAZ5': 'AT&T Inc - ineligible per manual audit',
+    '038222AF2': 'Applied Materials Inc - ineligible per manual audit',
+    '038222AH8': 'Applied Materials Inc - ineligible per manual audit',
+    '887317AN5': 'Time Warner Inc - ineligible per manual audit',
+    '00206RBD3': 'AT&T Inc - ineligible per manual audit',
+    '03523TBB3': 'Anheuser-Busch InBev - ineligible per manual audit',
+    '03523TBP2': 'Anheuser-Busch InBev - ineligible per manual audit',
+    '887317AQ8': 'Time Warner Inc - ineligible per manual audit',
+    '63946BAE0': 'NBCUniversal Media LLC - ineligible per manual audit',
+    '22160KAH8': 'Costco Wholesale Corp - ineligible per manual audit',
+    '925524BG4': 'Viacom Inc - ineligible per manual audit',
+    '037389AW3': 'Aon - ineligible per manual audit',
+    '92343VAX2': 'Verizon Communications Inc - ineligible per manual audit',
+    '428236BF9': 'HP Inc - ineligible per manual audit',
+    '428236BM4': 'HP Inc - ineligible per manual audit',
+    '92553PAJ1': 'ViacomCBS - ineligible per manual audit',
+    '682134AC5': 'Issuer unverified - ineligible per manual audit',
+    '913017BV0': 'Issuer unverified - ineligible per manual audit',
+    '30219GAE8': 'Express Scripts - ineligible per manual audit',
+    '362333AH9': 'Frontier Florida - ineligible per manual audit',
+    '00772BAN1': 'Issuer unverified - ineligible per manual audit',
+    '09062XAC7': 'Issuer unverified - ineligible per manual audit',
+    '03027XAE0': 'Issuer unverified - ineligible per manual audit',
+    '039483BB7': 'Issuer unverified - ineligible per manual audit',
+    '534187BB4': 'Issuer unverified - ineligible per manual audit',
+    '55907RAA6': 'Issuer unverified - ineligible per manual audit',
+    '693506BD8': 'Issuer unverified - ineligible per manual audit',
+    '709629AN9': 'Issuer unverified - ineligible per manual audit',
+    '219023AF5': 'Issuer unverified - ineligible per manual audit',
+    '228227BE3': 'Issuer unverified - ineligible per manual audit',
+    '460146CE1': 'Issuer unverified - ineligible per manual audit',
+    '00772BAQ4': 'Issuer unverified - ineligible per manual audit',
+    '466313AF0': 'Issuer unverified - ineligible per manual audit',
+    '902748AA0': 'Issuer unverified - ineligible per manual audit',
 }
 
 
