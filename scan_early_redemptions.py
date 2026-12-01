@@ -770,10 +770,6 @@ EARLY_REDEMPTIONS = {
     '031162CG3': ('2020-03-31', 100),  # Amgen Inc; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
     '30219GAL2': ('2020-03-31', 100),  # Express Scripts Holding Co; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
     '361841AG4': ('2020-03-31', 100),  # GLP Capital LP / GLP Financing II Inc; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
-    '349553AK3': ('2020-09-30', 100),  # Fortis Inc; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied); dataset last observed 2020-01, earlier exit remains unexplained
-    '913017CG2': ('2021-10-31', 100),  # United Technologies Corp; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied); dataset last observed 2020-03, earlier exit remains unexplained
-    '913017CQ0': ('2022-04-30', 100),  # United Technologies Corp; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied); dataset last observed 2020-03, earlier exit remains unexplained
-    '913017CN7': ('2024-03-31', 100),  # United Technologies Corp; user-confirmed redemption, 2024-03 month-end proxy (exact day not supplied); dataset last observed 2020-03, earlier exit remains unexplained
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -1184,6 +1180,10 @@ NOT_REDEEMED_EARLY = {
     '459200JW2': 'International Business Machines Corp - ineligible per manual audit',
     '641423CB2': 'Nevada Power Co - ineligible per manual audit',
     '913017CM9': 'United Technologies Corp - ineligible per manual audit',
+    '349553AK3': 'Fortis Inc - ineligible per manual audit (redemption does not explain premature exit)',
+    '913017CG2': 'United Technologies Corp - ineligible per manual audit (redemption does not explain premature exit)',
+    '913017CQ0': 'United Technologies Corp - ineligible per manual audit (redemption does not explain premature exit)',
+    '913017CN7': 'United Technologies Corp - ineligible per manual audit (redemption does not explain premature exit)',
 }
 
 
