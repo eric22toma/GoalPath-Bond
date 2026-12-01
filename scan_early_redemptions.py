@@ -770,6 +770,36 @@ EARLY_REDEMPTIONS = {
     '031162CG3': ('2020-03-31', 100),  # Amgen Inc; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
     '30219GAL2': ('2020-03-31', 100),  # Express Scripts Holding Co; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
     '361841AG4': ('2020-03-31', 100),  # GLP Capital LP / GLP Financing II Inc; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '26483EAG5': ('2019-03-31', 100),  # user-confirmed redemption, 2019-03 month-end proxy (exact day not supplied)
+    '929043AG2': ('2019-03-31', 100.82),  # user-confirmed redemption, 2019-03 month-end proxy (exact day not supplied)
+    '78572XAE1': ('2019-06-30', 100),  # Sabra Health Care REIT; user-confirmed redemption, 2019-06 month-end proxy (exact day not supplied)
+    '811065AB7': ('2019-06-30', 100),  # user-confirmed redemption, 2019-06 month-end proxy (exact day not supplied)
+    '25179MAK9': ('2019-07-31', 100),  # Devon Energy Corp; user-confirmed redemption, 2019-07 month-end proxy (exact day not supplied)
+    '25179MAP8': ('2019-07-31', 100),  # Devon Energy Corp; user-confirmed redemption, 2019-07 month-end proxy (exact day not supplied)
+    '25389JAJ5': ('2019-07-31', 100),  # Digital Realty Trust LP; user-confirmed redemption, 2019-07 month-end proxy (exact day not supplied)
+    '260543CC5': ('2019-07-31', 100),  # Dow Chemical Co; user-confirmed redemption, 2019-07 month-end proxy (exact day not supplied)
+    '585055AV8': ('2019-08-31', 103.426),  # Medtronic Inc; user-confirmed redemption, 2019-08 month-end proxy (exact day not supplied)
+    '585055AX4': ('2019-08-31', 100),  # Medtronic Inc; user-confirmed redemption, 2019-08 month-end proxy (exact day not supplied)
+    '14042E4A5': ('2019-08-31', 100),  # user-confirmed redemption, 2019-08 month-end proxy (exact day not supplied)
+    '015271AC3': ('2019-08-31', 100),  # user-confirmed redemption, 2019-08 month-end proxy (exact day not supplied)
+    '015271AF6': ('2019-08-31', 100),  # user-confirmed redemption, 2019-08 month-end proxy (exact day not supplied)
+    '92276MBB0': ('2019-08-31', 100),  # user-confirmed redemption, 2019-08 month-end proxy (exact day not supplied)
+    '90265EAH3': ('2019-09-30', 100),  # UDR Inc; user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '883556BC5': ('2019-09-30', 100),  # Thermo Fisher Scientific Inc; user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '42217KAU0': ('2019-09-30', 100),  # user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '42217KAW6': ('2019-09-30', 100),  # user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '10112RAR5': ('2019-09-30', 103.9),  # user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '29380TAT2': ('2019-09-30', 100),  # user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '48203RAH7': ('2019-09-30', 100),  # user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '92276MAX3': ('2019-09-30', 100),  # user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '53217VAE9': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '565849AN6': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '126408GT4': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '12673PAF2': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '133131AR3': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '235851AP7': ('2019-10-31', 100),  # user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '023135AL0': ('2019-11-30', 100),  # Amazon.com Inc; user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
+    '057224BC0': ('2019-11-30', 102.53),  # user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -1184,6 +1214,51 @@ NOT_REDEEMED_EARLY = {
     '913017CG2': 'United Technologies Corp - ineligible per manual audit (redemption does not explain premature exit)',
     '913017CQ0': 'United Technologies Corp - ineligible per manual audit (redemption does not explain premature exit)',
     '913017CN7': 'United Technologies Corp - ineligible per manual audit (redemption does not explain premature exit)',
+    '263534CE7': 'E I du Pont de Nemours and Co - ineligible per manual audit',
+    '887317AG0': 'Time Warner Inc - ineligible per manual audit',
+    '887317AK1': 'Time Warner Inc - ineligible per manual audit',
+    '263534BR9': 'E I du Pont de Nemours and Co - ineligible per manual audit',
+    '263534BZ1': 'E I du Pont de Nemours and Co - ineligible per manual audit',
+    '263534CB3': 'E I du Pont de Nemours and Co - ineligible per manual audit',
+    '263534CC1': 'E I du Pont de Nemours and Co - ineligible per manual audit',
+    '263534CJ6': 'E I du Pont de Nemours and Co - ineligible per manual audit',
+    '263534CK3': 'E I du Pont de Nemours and Co - ineligible per manual audit',
+    '52107QAF2': 'Issuer unverified - ineligible per manual audit',
+    '772739AP3': 'Issuer unverified - ineligible per manual audit',
+    '98372PAK4': 'Issuer unverified - ineligible per manual audit',
+    '404121AC9': 'HCA Inc - ineligible per manual audit',
+    '404121AE5': 'HCA Inc - ineligible per manual audit',
+    '92857WAV2': 'Vodafone Group PLC - ineligible per manual audit',
+    '31428XAZ9': 'FedEx Corp - ineligible per manual audit',
+    '02153LAA2': 'Alterra Finance LLC - ineligible per manual audit',
+    '883556AT9': 'Thermo Fisher Scientific Inc - ineligible per manual audit',
+    '032511BF3': 'Issuer unverified - ineligible per manual audit',
+    '101137AK3': 'Issuer unverified - ineligible per manual audit',
+    '219868BX3': 'Corporacion Andina de Fomento - ineligible per manual audit (not callable/DNE)',
+    '22303QAL4': 'Covidien - ineligible per manual audit',
+    '42217KAS5': 'Issuer unverified - ineligible per manual audit',
+    '744448CC3': 'Public Service Co of Colorado - ineligible per manual audit',
+    '585055BG0': 'Medtronic Inc - ineligible per manual audit',
+    '631103AD0': 'Issuer unverified - ineligible per manual audit',
+    '91913YAR1': 'Issuer unverified - ineligible per manual audit',
+    '02364WAX3': 'Issuer unverified - ineligible per manual audit',
+    '25470DAC3': 'Discovery Communications LLC - ineligible per manual audit',
+    '92343VCH5': 'Verizon Communications Inc - ineligible per manual audit',
+    '59156RAX6': 'MetLife Inc - ineligible per manual audit',
+    '90131HBP9': '21st Century Fox America Inc - ineligible per manual audit',
+    '70213BAA9': 'Issuer unverified - ineligible per manual audit',
+    '03938LAQ7': 'ArcelorMittal - ineligible per manual audit',
+    '20030NBA8': 'Comcast Corp - ineligible per manual audit',
+    '50065TAC7': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '620076BD0': 'Issuer unverified - ineligible per manual audit',
+    '63946BAD2': 'NBCUniversal Media LLC - ineligible per manual audit',
+    '00846UAG6': 'Issuer unverified - ineligible per manual audit',
+    '04530DAC6': 'Issuer unverified - ineligible per manual audit',
+    '33938EAQ0': 'Issuer unverified - ineligible per manual audit',
+    '416518AB4': 'Hartford Financial Services Group Inc - ineligible per manual audit',
+    '48203RAF1': 'Issuer unverified - ineligible per manual audit',
+    '487836BC1': 'Issuer unverified - ineligible per manual audit',
+    '713448BN7': 'PepsiCo Inc - ineligible per manual audit',
 }
 
 
