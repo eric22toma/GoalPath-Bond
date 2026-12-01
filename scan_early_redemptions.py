@@ -755,6 +755,25 @@ EARLY_REDEMPTIONS = {
     '05348EAP4': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
     '05348EAS8': ('2020-03-31', 100),  # user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
     '125509BP3': ('2020-03-31', 100),  # Cigna; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '002824BL3': ('2018-10-31', 100),  # Abbott Laboratories; user-confirmed redemption, 2018-10 month-end proxy (exact day not supplied)
+    '0258M0EK1': ('2019-04-30', 100),  # American Express Credit Corp; user-confirmed redemption, 2019-04 month-end proxy (exact day not supplied)
+    '25389JAN6': ('2019-07-31', 100),  # Digital Realty Trust LP; user-confirmed redemption, 2019-07 month-end proxy (exact day not supplied)
+    '07177MAD5': ('2019-08-31', 100),  # Baxalta Inc; user-confirmed redemption, 2019-08 month-end proxy (exact day not supplied)
+    '42225UAE4': ('2019-09-30', 100),  # Healthcare Trust of America Holdings LP; user-confirmed redemption, 2019-09 month-end proxy (exact day not supplied)
+    '91529YAM8': ('2019-10-31', 100),  # Unum Group; user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '035242AJ5': ('2019-10-31', 100),  # Anheuser-Busch InBev Finance Inc; user-confirmed redemption, 2019-10 month-end proxy (exact day not supplied)
+    '06051GGB9': ('2019-11-30', 100),  # Bank of America Corp; user-confirmed redemption, 2019-11 month-end proxy (exact day not supplied)
+    '002824BD1': ('2019-12-31', 100),  # Abbott Laboratories; user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '92340LAB5': ('2019-12-31', 100),  # VEREIT Operating Partnership LP; user-confirmed redemption, 2019-12 month-end proxy (exact day not supplied)
+    '31620MAS5': ('2020-01-31', 100),  # Fidelity National Information Services Inc; user-confirmed redemption, 2020-01 month-end proxy (exact day not supplied)
+    '0258M0EE5': ('2020-02-29', 100),  # American Express Credit Corp; user-confirmed redemption, 2020-02 month-end proxy (exact day not supplied)
+    '031162CG3': ('2020-03-31', 100),  # Amgen Inc; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '30219GAL2': ('2020-03-31', 100),  # Express Scripts Holding Co; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '361841AG4': ('2020-03-31', 100),  # GLP Capital LP / GLP Financing II Inc; user-confirmed redemption, 2020-03 month-end proxy (exact day not supplied)
+    '349553AK3': ('2020-09-30', 100),  # Fortis Inc; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied); dataset last observed 2020-01, earlier exit remains unexplained
+    '913017CG2': ('2021-10-31', 100),  # United Technologies Corp; user-confirmed redemption, 2021-10 month-end proxy (exact day not supplied); dataset last observed 2020-03, earlier exit remains unexplained
+    '913017CQ0': ('2022-04-30', 100),  # United Technologies Corp; user-confirmed redemption, 2022-04 month-end proxy (exact day not supplied); dataset last observed 2020-03, earlier exit remains unexplained
+    '913017CN7': ('2024-03-31', 100),  # United Technologies Corp; user-confirmed redemption, 2024-03 month-end proxy (exact day not supplied); dataset last observed 2020-03, earlier exit remains unexplained
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -1110,6 +1129,61 @@ NOT_REDEEMED_EARLY = {
     '134429AW9': 'Issuer unverified - ineligible per manual audit',
     '87612EAV8': 'Issuer unverified - ineligible per manual audit',
     '459200HA2': 'Issuer unverified - ineligible per manual audit',
+    '00817YAT5': 'Aetna Inc - ineligible per manual audit (not callable/DNE)',
+    '00817YAU2': 'Aetna Inc - ineligible per manual audit (not callable/DNE)',
+    '00817YAW8': 'Aetna Inc - ineligible per manual audit (not callable/DNE)',
+    '00817YAX6': 'Aetna Inc - ineligible per manual audit (not callable/DNE)',
+    '00817YAY4': 'Aetna Inc - ineligible per manual audit (not callable/DNE)',
+    '931427AM0': 'Walgreens Boots Alliance Inc - ineligible per manual audit (not callable/DNE)',
+    '931427AP3': 'Walgreens Boots Alliance Inc - ineligible per manual audit (not callable/DNE)',
+    '391164AG5': 'Great Plains Energy Inc - ineligible per manual audit (not callable/DNE)',
+    '391164AH3': 'Great Plains Energy Inc - ineligible per manual audit (not callable/DNE)',
+    '391164AJ9': 'Great Plains Energy Inc - ineligible per manual audit (not callable/DNE)',
+    '391164AK6': 'Great Plains Energy Inc - ineligible per manual audit (not callable/DNE)',
+    '035242AG1': 'Anheuser-Busch InBev Finance Inc - ineligible per manual audit (not callable/DNE)',
+    '747525AM5': 'Qualcomm Inc - ineligible per manual audit (not callable/DNE)',
+    '747525AP8': 'Qualcomm Inc - ineligible per manual audit (not callable/DNE)',
+    '24713GAD4': 'Delphi Automotive PLC - ineligible per manual audit (not callable/DNE)',
+    '694308HR1': 'Pacific Gas & Electric Co - ineligible per manual audit (not callable/DNE)',
+    '694308HW0': 'Pacific Gas & Electric Co - ineligible per manual audit (not callable/DNE)',
+    '694308HY6': 'Pacific Gas & Electric Co - ineligible per manual audit (not callable/DNE)',
+    '20826FAS5': 'ConocoPhillips - ineligible per manual audit (not callable/DNE)',
+    '67110KAA9': 'OM Asset Management PLC - ineligible per manual audit (not callable/DNE)',
+    '88167AAA9': 'Teva Pharmaceutical Finance III BV - ineligible per manual audit (not callable/DNE)',
+    '00206REK4': 'AT&T Inc - ineligible per manual audit (not callable/DNE)',
+    '62854AAJ3': 'Mylan NV - ineligible per manual audit (not callable/DNE)',
+    '00206REL2': 'AT&T Inc - ineligible per manual audit (not callable/DNE)',
+    '00206REM0': 'AT&T Inc - ineligible per manual audit (not callable/DNE)',
+    '00206REN8': 'AT&T Inc - ineligible per manual audit (not callable/DNE)',
+    '00206REP3': 'AT&T Inc - ineligible per manual audit (not callable/DNE)',
+    '00206REQ1': 'AT&T Inc - ineligible per manual audit (not callable/DNE)',
+    '067383AE9': 'C R Bard Inc - ineligible per manual audit (not callable/DNE)',
+    '71654QBZ4': 'Petroleos Mexicanos - ineligible per manual audit (not callable/DNE)',
+    '92343VDG6': 'Verizon Communications Inc - ineligible per manual audit (not callable/DNE)',
+    '90131HCD5': '21st Century Fox America Inc - ineligible per manual audit (not callable/DNE)',
+    '92343VDF8': 'Verizon Communications Inc - ineligible per manual audit (not callable/DNE)',
+    '035240AD2': 'Anheuser-Busch InBev Worldwide Inc - ineligible per manual audit (not callable/DNE)',
+    '263534CL1': 'E I du Pont de Nemours and Co - ineligible per manual audit (not callable/DNE)',
+    '23355LAB2': 'DXC Technology Co - ineligible per manual audit (not callable/DNE)',
+    '694308HP5': 'Pacific Gas & Electric Co - ineligible per manual audit (not callable/bankruptcy)',
+    '694308HS9': 'Pacific Gas & Electric Co - ineligible per manual audit (not callable/bankruptcy)',
+    '002824BC3': 'Abbott Laboratories - ineligible per manual audit',
+    '00206RCX8': 'AT&T Inc - ineligible per manual audit',
+    '00206RCY6': 'AT&T Inc - ineligible per manual audit',
+    '00206RDA7': 'AT&T Inc - ineligible per manual audit',
+    '05526DAR6': 'B A T Capital Corp - ineligible per manual audit',
+    '842587CQ8': 'Southern Co - ineligible per manual audit',
+    '91911TAN3': 'Vale Overseas Ltd - ineligible per manual audit',
+    '20030NCP4': 'Comcast Corp - ineligible per manual audit',
+    '695156AS8': 'Packaging Corp of America - ineligible per manual audit',
+    '209115AD6': 'Consolidated Edison Inc - ineligible per manual audit',
+    '724479AM2': 'Pitney Bowes Inc - ineligible per manual audit',
+    '20030NCQ2': 'Comcast Corp - ineligible per manual audit',
+    '373334KJ9': 'Georgia Power Co - ineligible per manual audit',
+    '459200JF9': 'International Business Machines Corp - ineligible per manual audit',
+    '459200JW2': 'International Business Machines Corp - ineligible per manual audit',
+    '641423CB2': 'Nevada Power Co - ineligible per manual audit',
+    '913017CM9': 'United Technologies Corp - ineligible per manual audit',
 }
 
 
