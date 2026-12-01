@@ -827,15 +827,12 @@ EARLY_REDEMPTIONS = {
     '039483BP6': ('2020-09-30', 100),  # Archer Daniels Midland Co; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
     '20030NBR1': ('2020-09-30', 100),  # Comcast Corp; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
     '615369AG0': ('2020-09-30', 100),  # Moody's Corp; user-confirmed redemption, 2020-09 month-end proxy (exact day not supplied)
-    '56585AAZ5': ('2020-10-31', 100),  # Marathon Petroleum Corp; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied); dataset last observed 2020-08, earlier exit remains unexplained
     '46625HRT9': ('2020-10-31', 100),  # JPMorgan Chase & Co; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
     '50077LAJ5': ('2020-10-31', 100),  # Kraft Heinz Foods Co; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied)
-    '023608AF9': ('2020-10-31', 100),  # Ameren Corp; user-confirmed redemption, 2020-10 month-end proxy (exact day not supplied); dataset last observed 2016-12, earlier exit remains unexplained
     '34959JAF5': ('2020-11-30', 100),  # Fortive Corp; user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
     '38145GAG5': ('2020-11-30', 100),  # Goldman Sachs Group Inc; user-confirmed redemption, 2020-11 month-end proxy (exact day not supplied)
     '609207AQ8': ('2020-12-31', 100),  # Mondelez International Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
     '98389BAT7': ('2020-12-31', 100),  # Xcel Energy Inc; user-confirmed redemption, 2020-12 month-end proxy (exact day not supplied)
-    '25470DBA6': ('2021-07-31', 100),  # Discovery Communications LLC; user-confirmed redemption, 2021-07 month-end proxy (exact day not supplied); dataset last observed 2020-05, earlier exit remains unexplained
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -1335,6 +1332,9 @@ NOT_REDEEMED_EARLY = {
     '302154BK4': 'Issuer unverified - ineligible per manual audit (DNE)',
     '302154BT5': 'Issuer unverified - ineligible per manual audit (DNE)',
     '302154BV0': 'Issuer unverified - ineligible per manual audit (DNE)',
+    '56585AAZ5': 'Marathon Petroleum Corp - ineligible per manual audit (redemption does not explain premature exit)',
+    '023608AF9': 'Ameren Corp - ineligible per manual audit (redemption does not explain premature exit)',
+    '25470DBA6': 'Discovery Communications LLC - ineligible per manual audit (redemption does not explain premature exit)',
 }
 
 
