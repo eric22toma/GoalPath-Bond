@@ -594,6 +594,38 @@ EARLY_REDEMPTIONS = {
     '337738AM0': ('2022-07-31', 100),  # Schlumberger Finance BV; user-confirmed redemption, 2022-07 month-end proxy (exact day not supplied)
     '375558BC6': ('2022-07-31', 100),  # Gilead Sciences Inc; user-confirmed redemption, 2022-07 month-end proxy (exact day not supplied)
     '571903AK9': ('2022-06-30', 100),  # Marsh & McLennan Cos Inc; user-confirmed redemption, 2022-06 month-end proxy (exact day not supplied)
+    '024836AA6': ('2022-09-30', 100),  # American Campus Communities Operating Partnership LP; user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '406216BD2': ('2022-09-30', 100),  # user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '49446RAK5': ('2022-09-30', 100),  # user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '64110DAD6': ('2022-09-30', 100),  # user-confirmed redemption, 2022-09 month-end proxy (exact day not supplied)
+    '294429AJ4': ('2022-10-31', 100),  # user-confirmed redemption, 2022-10 month-end proxy (exact day not supplied)
+    '431282AM4': ('2022-10-31', 100),  # user-confirmed redemption, 2022-10 month-end proxy (exact day not supplied)
+    '712704AA3': ('2022-10-31', 100),  # user-confirmed redemption, 2022-10 month-end proxy (exact day not supplied)
+    '026874DD6': ('2022-10-31', 100),  # user-confirmed redemption, 2022-10 month-end proxy (exact day not supplied)
+    '037411BD6': ('2022-10-31', 100),  # Apache Corp; user-confirmed redemption, 2022-10 month-end proxy (exact day not supplied)
+    '171798AC5': ('2022-10-31', 100),  # user-confirmed redemption, 2022-10 month-end proxy (exact day not supplied)
+    '256677AC9': ('2022-10-31', 100),  # user-confirmed redemption, 2022-10 month-end proxy (exact day not supplied)
+    '448579AE2': ('2022-10-31', 100),  # user-confirmed redemption, 2022-10 month-end proxy (exact day not supplied)
+    '096630AC2': ('2022-11-30', 100),  # user-confirmed redemption, 2022-11 month-end proxy (exact day not supplied)
+    '608190AJ3': ('2022-11-30', 100),  # user-confirmed redemption, 2022-11 month-end proxy (exact day not supplied)
+    '674599CE3': ('2022-11-30', 100),  # user-confirmed redemption, 2022-11 month-end proxy (exact day not supplied)
+    '577081AY8': ('2022-12-31', 100),  # user-confirmed redemption, 2022-12 month-end proxy (exact day not supplied)
+    '785592AD8': ('2022-12-31', 100),  # user-confirmed redemption, 2022-12 month-end proxy (exact day not supplied)
+    '232820AJ9': ('2023-01-31', 100),  # user-confirmed redemption, 2023-01 month-end proxy (exact day not supplied)
+    '759509AE2': ('2023-01-31', 100),  # user-confirmed redemption, 2023-01 month-end proxy (exact day not supplied)
+    '361841AF6': ('2023-02-28', 100),  # user-confirmed redemption, 2023-02 month-end proxy (exact day not supplied)
+    '68268NAL7': ('2023-02-28', 100),  # user-confirmed redemption, 2023-02 month-end proxy (exact day not supplied)
+    '44106MAR3': ('2023-03-31', 100),  # Hospitality Properties Trust (Service Properties Trust); user-confirmed redemption, 2023-03 month-end proxy (exact day not supplied)
+    '224399AR6': ('2023-04-30', 100),  # user-confirmed redemption, 2023-04 month-end proxy (exact day not supplied)
+    '059165EF3': ('2023-05-31', 100),  # Banco Santander SA; user-confirmed redemption, 2023-05 month-end proxy (exact day not supplied)
+    '465685AG0': ('2023-06-30', 100),  # ITC Holdings Corp; user-confirmed redemption, 2023-06 month-end proxy (exact day not supplied)
+    '682680AR4': ('2023-06-30', 100),  # user-confirmed redemption, 2023-06 month-end proxy (exact day not supplied)
+    '629568BB1': ('2023-06-30', 100),  # Nabors Industries; user-confirmed redemption, 2023-06 month-end proxy (exact day not supplied)
+    '496902AN7': ('2023-08-31', 100),  # Kinross Gold; user-confirmed redemption, 2023-08 month-end proxy (exact day not supplied)
+    '724479AJ9': ('2023-08-31', 100),  # Pitney Bowes; user-confirmed redemption, 2023-08 month-end proxy (exact day not supplied)
+    '615369AC9': ('2023-09-30', 100),  # Moody's Corp; user-confirmed redemption, 2023-09 month-end proxy (exact day not supplied)
+    '29273RBB4': ('2023-11-30', 100),  # user-confirmed redemption, 2023-11 month-end proxy (exact day not supplied)
+    '675232AA0': ('2023-11-30', 100),  # user-confirmed redemption, 2023-11 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -829,6 +861,35 @@ NOT_REDEEMED_EARLY = {
     '053807AR4': 'Avnet Inc - ineligible per manual audit',
     '21036PAL2': 'Constellation Brands Inc - ineligible per manual audit',
     '585055BS4': 'Medtronic Inc - ineligible per manual audit',
+    '10553YAF2': 'Braskem Finance - ineligible per manual audit (not callable/DNE)',
+    '04621WAC4': 'Assured Guaranty US Holdings - ineligible per manual audit',
+    '91915WAB8': 'Validus Holdings - ineligible per manual audit',
+    '91529YAK2': 'Issuer unverified - ineligible per manual audit',
+    '001055AM4': 'Issuer unverified - ineligible per manual audit',
+    '278062AC8': 'Issuer unverified - ineligible per manual audit',
+    '377372AH0': 'Issuer unverified - ineligible per manual audit',
+    '780153AU6': 'Issuer unverified - ineligible per manual audit',
+    '001055AP7': 'Issuer unverified - ineligible per manual audit',
+    '920355AJ3': 'Issuer unverified - ineligible per manual audit (not callable/data error)',
+    '25470DAH2': 'Issuer unverified - ineligible per manual audit',
+    '33938EAS6': 'Issuer unverified - ineligible per manual audit',
+    '713409AC4': 'Issuer unverified - ineligible per manual audit',
+    '04522KAF3': 'Issuer unverified - ineligible per manual audit (not callable/DNE)',
+    '04522KAH9': 'Issuer unverified - ineligible per manual audit (not callable/DNE)',
+    '37045VAE0': 'Issuer unverified - ineligible per manual audit',
+    '59156RBB3': 'Issuer unverified - ineligible per manual audit',
+    '45687AAJ1': 'Issuer unverified - ineligible per manual audit',
+    '74435KAA3': 'Prudential PLC - ineligible per manual audit (not callable/DNE)',
+    '78486QAD3': 'SVB Financial Group - ineligible per manual audit (not callable/DNE)',
+    '075896AB6': 'Bed Bath & Beyond - ineligible per manual audit (not callable/DNE)',
+    '075896AC4': 'Bed Bath & Beyond - ineligible per manual audit (not callable/DNE)',
+    '373298CF3': 'Issuer unverified - ineligible per manual audit (not callable/DNE)',
+    '225433AC5': 'Credit Suisse Group Funding - ineligible per manual audit (not callable/DNE)',
+    '225433AF8': 'Credit Suisse Group Funding - ineligible per manual audit (not callable/DNE)',
+    '225433AR2': 'Credit Suisse Group Funding Guernsey Ltd - ineligible per manual audit (not callable/DNE)',
+    '279158AC3': 'Issuer unverified - ineligible per manual audit (not callable/DNE)',
+    '29082HAA0': 'Embraer Netherlands Finance - ineligible per manual audit (not callable/DNE)',
+    '29365PAP7': 'Issuer unverified - ineligible per manual audit (not callable/DNE)',
 }
 
 
