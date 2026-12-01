@@ -1087,7 +1087,7 @@ NOT_REDEEMED_EARLY = {
     '883556AX0': 'Thermo Fisher Scientific Inc - ineligible per manual audit',
     '883556BH4': 'Thermo Fisher Scientific Inc - ineligible per manual audit',
     '959802AL3': 'Western Union Co - ineligible per manual audit',
-    '615369AA3': 'Moody's Corp - ineligible per manual audit',
+    '615369AA3': 'Moody''s Corp - ineligible per manual audit',
     '031162BD1': 'Amgen Inc - ineligible per manual audit',
     '03938LAX2': 'ArcelorMittal - ineligible per manual audit',
     '33582VAB4': 'Issuer unverified - ineligible per manual audit',
