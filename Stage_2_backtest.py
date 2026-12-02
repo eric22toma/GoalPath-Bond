@@ -16,15 +16,15 @@ from Stage_2_multi_period_optimizer import (TRANSACTION_COST, GAMMA,
     TURNOVER_MULTIPLIER, TERMINAL_TE_CAP, MAX_CASH_WEIGHT, MAX_WEIGHT)
 from backtest_stage1 import evaluate_month
 
-# Final calibration Part D: investor-adaptive selection from Parts B and C.
+# Final Part D: rerun the three retained Pareto strategies from cash.
 START_MONTH = '2023-12'
 END_MONTH = '2025-09'      # Common realized window: Jan 2024–Oct 2025.
 CALIBRATION_END = '2024-12'  # Realized month; 2025 is retrospective validation.
 K_VALUES = (10, 25, 50)
 GAMMA_VALUES = (0.1, 1, 10, 100)
-REFERENCE_K, REFERENCE_GAMMA = 25, 1.0
+TE_SCREEN = 0.013  # Historical annualized net TE, not an optimizer constraint.
 CALIBRATION_DIR = PROJECT_ROOT / 'Stage_2_outputs' / 'backtest_final_calibration'
-OUTPUT_DIR = CALIBRATION_DIR / 'D_investor_adaptive_selection'
+OUTPUT_DIR = CALIBRATION_DIR / 'D_revised_conservative_selection'
 
 BASE_PARAMETERS = {
     'duration_tolerance': DURATION_TOLERANCE,
@@ -34,19 +34,17 @@ BASE_PARAMETERS = {
     'uncertainty_scale': UNCERTAINTY_SCALE,
     'terminal_te_cap': TERMINAL_TE_CAP,
 }
-# Four global Pareto members plus the forecast-free H3 challenger.
-# Preserve the exact B/C parameter ordering for matching archived strategy IDs.
+# S1-S3: retained global Pareto members after the reference-profile TE screen.
+# Preserve their exact B/C parameter settings and original model IDs.
 SHORTLIST = (
     ('random_walk', 1, (('turnover_multiplier', 10),)),
     ('direct', 1, (('turnover_multiplier', 5), ('krd_tolerance', 0.5))),
     ('constant', 3, (('turnover_multiplier', 10), ('krd_tolerance', 0.5))),
-    ('constant', 3, (('uncertainty_scale', 0.5), ('turnover_multiplier', 5))),
-    ('random_walk', 3, (('turnover_multiplier', 10), ('krd_tolerance', 0.5))),
 )
 
 
 def comparisons():
-    """Five calibrated models for each of the 12 investor profiles."""
+    """Three retained models for each of the 12 investor profiles."""
     return [(model, h, k, gamma, changes)
             for k in K_VALUES for gamma in GAMMA_VALUES
             for model, h, changes in SHORTLIST]
@@ -71,20 +69,11 @@ def strategy_parameters(gamma, changes):
     return {**BASE_PARAMETERS, **dict(changes), 'gamma': gamma}
 
 
-def is_reference(config):
-    return config[2] == REFERENCE_K and config[3] == REFERENCE_GAMMA
-
-
-def reference_folder(changes):
-    return 'B_parameter_sensitivity' if len(changes) == 1 else 'C_parameter_interactions'
-
-
 def config_metadata(model, h, k, gamma, changes):
     return {
         'model_id': model_id(model, h, changes),
-        'reused_reference': is_reference((model, h, k, gamma, changes)),
-        'source_phase': ('B' if len(changes) == 1 else 'C')
-                        if is_reference((model, h, k, gamma, changes)) else 'D',
+        'reused_reference': False,
+        'source_phase': 'D',
     }
 
 
@@ -322,64 +311,8 @@ def save_progress(monthly, positions, plans, failures):
         temporary.replace(path)
 
 
-def load_reference_paths(configs, months):
-    """Reuse complete B/C histories, with the same dates and full settings."""
-    monthly, positions, plans = [], [], []
-    cache = {}
-    decision_months = {str(m) for m in months}
-    target_months = {str(m + 1) for m in months}
-    for model, h, k, gamma, changes in configs:
-        folder = reference_folder(changes)
-        if folder not in cache:
-            directory = CALIBRATION_DIR / folder
-            cache[folder] = {
-                key: pd.read_csv(directory / filename, dtype={'cusip': str} if key == 'holdings' else None)
-                for key, filename in (
-                    ('summary', 'Stage_2_summary.csv'),
-                    ('monthly', 'Stage_2_monthly_results.csv'),
-                    ('holdings', 'Stage_2_holdings.csv'),
-                    ('plans', 'Stage_2_planned_monthly.csv'),
-                )
-            }
-        archive = cache[folder]
-        old_name = archived_name(model, h, k, changes)
-        new_name = strategy_name(model, h, k, gamma, changes)
-        settings = strategy_parameters(gamma, changes)
-        metadata = config_metadata(model, h, k, gamma, changes)
-        reference = archive['summary'].loc[archive['summary'].strategy.eq(old_name)]
-        expected = {**settings, 'K': k, 'H': h, 'months': len(months),
-                    'initial_capital': INITIAL_CAPITAL, 'candidate_count': CANDIDATE_COUNT,
-                    'transaction_cost_rate': TRANSACTION_COST, 'max_cash_weight': MAX_CASH_WEIGHT,
-                    'max_bond_weight': MAX_WEIGHT, 'solver_time_limit_seconds': 120}
-        if len(reference) != 1 or any(not np.isclose(float(reference.iloc[0][key]), value)
-                                      for key, value in expected.items()):
-            raise ValueError(f'Archived reference settings do not match: {old_name}')
-        m = archive['monthly'].loc[archive['monthly'].strategy.eq(old_name)].copy()
-        p = archive['plans'].loc[archive['plans'].strategy.eq(old_name)].copy()
-        held = archive['holdings'].loc[archive['holdings'].strategy.eq(old_name)].copy()
-        if (len(m) != len(months) or set(m.decision_month) != decision_months
-                or set(m.target_month) != target_months
-                or len(p) != len(months) * h
-                or set(zip(p.decision_month, p.horizon_step)) !=
-                   {(month, step) for month in decision_months for step in range(1, h + 1)}
-                or set(held.decision_month) != decision_months
-                or not held.groupby('decision_month').size().reindex(m.decision_month)
-                           .eq(m.holdings_count.to_numpy()).all()):
-            raise ValueError(f'Incomplete archived reference history: {old_name}')
-        for frame in (m, p, held):
-            frame['strategy'] = new_name
-            frame['K'] = k
-            frame['gamma'] = gamma
-            for key, value in metadata.items():
-                frame[key] = value
-        monthly.extend(m.to_dict('records'))
-        positions.append(held)
-        plans.extend(p.to_dict('records'))
-    return monthly, positions, plans
-
-
 def evaluate_profiles(summary, manifest):
-    """Rank complete strategies within each investor profile; retain failed rows."""
+    """Screen complete S1-S3 paths by historical TE, then rank eligible paths."""
     metrics = ['strategy', 'months', 'annualized_net_tracking_error',
                'annualized_mean_net_active_return', 'annualized_net_active_rmse',
                'cumulative_net_return', 'cumulative_benchmark_return',
@@ -387,52 +320,81 @@ def evaluate_profiles(summary, manifest):
                'average_holdings', 'max_holdings', 'average_effective_holdings',
                'average_expected_monthly_tracking_error', 'optimal_months',
                'total_runtime_seconds']
+    labels = {model_id(model, h, changes): f'S{i}'
+              for i, (model, h, changes) in enumerate(SHORTLIST, start=1)}
     ranked = manifest.merge(summary.reindex(columns=metrics), on='strategy',
                             how='left', validate='one_to_one')
-    ranked['complete'] = ranked.months.notna()
-    # Returns in decimal units. Multiplying monthly utility by 12 preserves rankings.
+    ranked['strategy_label'] = ranked.model_id.map(labels)
+    ranked['complete'] = ranked.months.eq(len(pd.period_range(START_MONTH, END_MONTH, freq='M')))
+    # Keep the original utility definition in decimal units.
     ranked['annualized_net_utility'] = (ranked.annualized_mean_net_active_return
                                        - ranked.gamma * ranked.annualized_net_tracking_error ** 2)
+    valid = np.isfinite(ranked[['annualized_net_tracking_error',
+                                'annualized_net_utility', 'cumulative_net_return']]
+                        .astype(float)).all(axis=1)
+    ranked['te_threshold'] = TE_SCREEN
+    ranked['eligible'] = (ranked.complete & valid
+                          & ranked.annualized_net_tracking_error.le(TE_SCREEN))
+    ranked['eligibility_reason'] = np.select(
+        [~ranked.complete, ~valid, ~ranked.eligible],
+        ['incomplete_path', 'invalid_metrics', 'above_te_threshold'],
+        default='eligible')
     ranked = ranked.sort_values(
-        ['K', 'gamma', 'annualized_net_utility', 'annualized_net_active_rmse',
-         'average_monthly_one_way_turnover', 'model_id'],
-        ascending=[True, True, False, True, True, True], na_position='last')
-    ranked['utility_rank'] = ranked.groupby(['K', 'gamma']).cumcount().add(1).where(ranked.complete)
+        ['K', 'gamma', 'eligible', 'annualized_net_utility',
+         'annualized_net_active_rmse', 'average_monthly_one_way_turnover', 'model_id'],
+        ascending=[True, True, False, False, True, True, True], na_position='last')
+    ranked['utility_rank'] = ranked.groupby(['K', 'gamma']).cumcount().add(1).where(ranked.eligible)
+    # Section 9.2.4 defines Pareto efficiency using cumulative net return and annualized TE.
+    # This is a diagnostic; the selection rule is maximum utility among eligible strategies.
     ranked['pareto_efficient'] = False
-    for _, group in ranked.loc[ranked.complete].groupby(['K', 'gamma']):
+    for _, group in ranked.loc[ranked.eligible].groupby(['K', 'gamma']):
         for idx, row in group.iterrows():
             te = group.annualized_net_tracking_error
-            ret = group.annualized_mean_net_active_return
+            ret = group.cumulative_net_return
             dominated = ((te <= row.annualized_net_tracking_error)
-                         & (ret >= row.annualized_mean_net_active_return)
+                         & (ret >= row.cumulative_net_return)
                          & ((te < row.annualized_net_tracking_error)
-                            | (ret > row.annualized_mean_net_active_return))).any()
+                            | (ret > row.cumulative_net_return))).any()
             ranked.loc[idx, 'pareto_efficient'] = not dominated
     winners = ranked.loc[ranked.utility_rank.eq(1)].copy()
-    # Compare a universal model with the best available model per profile.
     ranked = ranked.merge(winners[['K', 'gamma', 'annualized_net_utility']].rename(
         columns={'annualized_net_utility': 'best_profile_utility'}),
         on=['K', 'gamma'], how='left', validate='many_to_one')
-    ranked['utility_regret'] = ranked.best_profile_utility - ranked.annualized_net_utility
-    universal = ranked.groupby('model_id', as_index=False).agg(
+    ranked['utility_regret'] = (ranked.best_profile_utility
+                                - ranked.annualized_net_utility).where(ranked.eligible)
+    universal = ranked.groupby(['model_id', 'strategy_label'], as_index=False).agg(
         complete_profiles=('complete', 'sum'),
+        eligible_profiles=('eligible', 'sum'),
         mean_utility_regret=('utility_regret', 'mean'),
         max_utility_regret=('utility_regret', 'max'))
-    universal['eligible_universal'] = universal.complete_profiles.eq(len(K_VALUES) * len(GAMMA_VALUES))
+    universal['eligible_universal'] = universal.eligible_profiles.eq(len(K_VALUES) * len(GAMMA_VALUES))
+    # A partial-profile mean is not comparable to a universal strategy's mean.
+    universal = universal.rename(columns={'mean_utility_regret': 'mean_eligible_profile_regret',
+                                          'max_utility_regret': 'max_eligible_profile_regret'})
+    universal['mean_utility_regret'] = universal.mean_eligible_profile_regret.where(universal.eligible_universal)
+    universal['max_utility_regret'] = universal.max_eligible_profile_regret.where(universal.eligible_universal)
     universal = universal.sort_values(['eligible_universal', 'mean_utility_regret', 'model_id'],
                                       ascending=[False, True, True])
-    # Include profiles with no completed strategy instead of silently dropping them.
+    # Explicitly retain any profile with no eligible model; never relax the screen silently.
     profiles = manifest[['K', 'gamma']].drop_duplicates()
     winners = profiles.merge(winners, on=['K', 'gamma'], how='left', validate='one_to_one')
+    winners['selection_status'] = np.where(winners.strategy_label.notna(), 'selected', 'no_eligible_strategy')
+    matrix = (winners.pivot(index='gamma', columns='K', values='strategy_label')
+              .reindex(index=GAMMA_VALUES, columns=K_VALUES).fillna('NO_ELIGIBLE_STRATEGY'))
+    matrix.columns = [f'K_{k}' for k in matrix.columns]
     ranked.to_csv(OUTPUT_DIR / 'Stage_2_profile_rankings.csv', index=False)
     winners.to_csv(OUTPUT_DIR / 'Stage_2_profile_winners.csv', index=False)
     universal.to_csv(OUTPUT_DIR / 'Stage_2_universal_comparison.csv', index=False)
+    matrix.to_csv(OUTPUT_DIR / 'Stage_2_selection_matrix.csv', index_label='gamma')
+    print(f'\nPart D eligibility: {int(ranked.complete.sum())}/{len(ranked)} complete; '
+          f'{int(ranked.eligible.sum())} eligible at TE <= {TE_SCREEN:.2%}; '
+          f'{int(winners.strategy_label.notna().sum())}/{len(profiles)} profiles covered.')
+    print(matrix.to_string())
 
 
 def main():
     all_configs = comparisons()
-    reference_configs = [config for config in all_configs if is_reference(config)]
-    configs = [config for config in all_configs if not is_reference(config)]
+    configs = all_configs  # Recompute every path, including the three former references.
     longest_horizon = max(h for _, h, _, _, _ in all_configs)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     manifest = pd.DataFrame([
@@ -441,16 +403,24 @@ def main():
          **variation_labels(changes), **strategy_parameters(gamma, changes),
          **config_metadata(model, h, k, gamma, changes)}
         for model, h, k, gamma, changes in all_configs])
+    manifest['te_threshold'] = TE_SCREEN
+    manifest['strategy_label'] = manifest.model_id.map({
+        model_id(model, h, changes): f'S{i}'
+        for i, (model, h, changes) in enumerate(SHORTLIST, start=1)})
     if manifest.strategy.duplicated().any():
         raise ValueError('Duplicate Part D strategy IDs.')
     manifest.to_csv(OUTPUT_DIR / 'Stage_2_configurations.csv', index=False)
-    # Clear final summaries so an interrupted rerun cannot leave a stale ranking.
+    # Clear only generated outputs in this separate final-run directory.
+    # Prevent an interrupted rerun from leaving stale results from a prior run.
     for filename in ('Stage_2_summary.csv', 'Stage_2_split_summary.csv',
                      'Stage_2_profile_rankings.csv', 'Stage_2_profile_winners.csv',
-                     'Stage_2_universal_comparison.csv'):
+                     'Stage_2_universal_comparison.csv', 'Stage_2_selection_matrix.csv',
+                     'Stage_2_forecast_accuracy.csv', 'Stage_2_monthly_results.csv',
+                     'Stage_2_holdings.csv', 'Stage_2_planned_monthly.csv',
+                     'Stage_2_failed_strategies.csv'):
         (OUTPUT_DIR / filename).unlink(missing_ok=True)
     months = pd.period_range(START_MONTH, END_MONTH, freq='M')
-    monthly, positions, plans = load_reference_paths(reference_configs, months)
+    monthly, positions, plans = [], [], []
     failures = []
     forecasts, errors = load_forecast_history(longest_horizon)
     accuracy = forecast_accuracy_by_horizon(forecasts)
@@ -468,10 +438,10 @@ def main():
     print(f'Decision months: {START_MONTH} through {END_MONTH}; '
           f'realized returns: {pd.Period(START_MONTH, freq="M") + 1} through '
           f'{pd.Period(END_MONTH, freq="M") + 1}')
-    print(f'Strategies: {len(all_configs)} total; {len(configs)} new; '
-          f'{len(reference_configs)} reused; initial capital: ${INITIAL_CAPITAL:,.2f}')
+    print(f'Strategies: {len(configs)} fresh paths; 0 reused; '
+          f'initial capital: ${INITIAL_CAPITAL:,.2f}; historical TE screen: {TE_SCREEN:.2%}')
     print(f'\nSTRATEGY GRID ({len(configs)} new independent portfolios):')
-    print(manifest[['forecast', 'H', 'K', 'gamma', 'varied_parameter', 'parameter_value', 'reused_reference']]
+    print(manifest[['strategy_label', 'forecast', 'H', 'K', 'gamma', 'varied_parameter', 'parameter_value', 'reused_reference']]
           .to_string(index=False))
     print('Execute only the FIRST planned trades; all later planned trades are discarded.')
     print('Fees are funded from portfolio cash (unlike the Stage 1 fee convention).')
