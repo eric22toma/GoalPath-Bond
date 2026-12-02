@@ -1,0 +1,4 @@
+model_id,strategy_label,complete_profiles,eligible_profiles,mean_eligible_profile_regret,max_eligible_profile_regret,eligible_universal,mean_utility_regret,max_utility_regret
+direct_H1_turnover_multiplier_5_krd_tolerance_0.5,S2,12,12,0.0029109795149323396,0.0123412259319528,True,0.0029109795149323396,0.0123412259319528
+constant_H3_turnover_multiplier_10_krd_tolerance_0.5,S3,12,5,0.0015969563066981073,0.006286343907913476,False,,
+random_walk_H1_turnover_multiplier_10,S1,12,9,0.011520977882146252,0.020767693741914034,False,,
