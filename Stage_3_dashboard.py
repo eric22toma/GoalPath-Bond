@@ -38,8 +38,8 @@ SELECTION = {
     100: {10: "S2", 25: "S3", 50: "S1"},
 }
 
-# Preserve training history from 2016; begin investment decisions in December 2017.
-FIRST_DECISION = pd.Period("2017-12", freq="M")
+# Preserve training history from 2016; begin investment decisions in December 2019.
+FIRST_DECISION = pd.Period("2019-12", freq="M")
 RISK_LABELS = {"Low": 0.1, "Medium": 1.0, "High": 10.0, "Very high": 100.0}
 ERROR_COLS = ["return_error", "constant_return_error", "random_walk_return_error"]
 FORECAST_COLS = ["predicted_dy_pp", "predicted_return",
@@ -103,7 +103,7 @@ def load_engine_data():
 def investment_window(data):
     """Common contiguous decision window with H=1–3 inputs and settled returns.
 
-    Start no earlier than Dec 2017. Require some mature forecast errors for
+    Start no earlier than Dec 2019. Require some mature forecast errors for
     each model/horizon (six pooled observations, not six months per bond).
     The Stage 2 builder still checks actual candidate-level uncertainty.
     """
@@ -312,7 +312,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <label><input type="radio" name="risk" value="100"><span>Very high</span></label></div>
 <div class="grid"><div><label for="goal">Desired annualized return (%)</label><input id="goal" type="number" step="any" value="6" required></div>
 <div><label for="months">Investment horizon (months)</label><input id="months" type="number" min="1" step="1" value="36" required></div></div>
-<p class="note">Historical data from 2016; investment begins January 2018 or later if required by forecast warm-up, through the latest available 2025 forecast and return data.</p>
+<p class="note">Historical data from 2016; first investment decision in December 2019 (first realized return January 2020), through the latest available 2025 forecast and return data.</p>
 <button id="run" type="submit">Evaluate my goal</button></form>
 <div id="status" class="hidden" aria-live="polite"><p id="statusText" class="notice"></p><progress id="progress" max="1" value="0"></progress></div>
 <section id="results" class="hidden"><hr><p class="note">Automatically selected configuration</p><h2 id="model"></h2><p id="period" class="note"></p><p id="warnings" class="notice warn hidden"></p>
