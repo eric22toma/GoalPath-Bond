@@ -204,7 +204,8 @@ def evaluate_goal(k, gamma, capital, months, goal, progress):
     target = capital * math.exp(math.log1p(goal) * months / 12)
     if not math.isfinite(target) or target <= 0:
         raise ValueError("Target wealth is outside the supported numerical range.")
-    primary = SELECTION[gamma][reference_k(k)]
+    # Temporary controlled S3 sensitivity test; all other profiles retain Part D selection.
+    primary = "S3" if k == 25 and gamma == 1.0 else SELECTION[gamma][reference_k(k)]
     progress.progress(0.0, text="Loading bond history and forecasts")
     try:
         with solver_lock():
