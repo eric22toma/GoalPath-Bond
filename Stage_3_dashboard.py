@@ -26,7 +26,8 @@ MODEL_NAMES = {
 }
 K_VALUES = (10, 25, 50)
 GAMMA_VALUES = (0.1, 1, 10, 100)
-# Experimental Part D rescreen: S1-S3 only, completed paths with annualized net TE <= 1.30%.
+# Final Part D calibration: 36/36 paths completed, 26 eligible at annualized net TE <= 1.30%.
+# Source: D_revised_conservative_selection/Stage_2_selection_matrix.csv.
 SELECTION = {
     0.1: {10: "S2", 25: "S3", 50: "S2"},
     1: {10: "S2", 25: "S3", 50: "S2"},
@@ -261,7 +262,6 @@ def result_payload(result):
         "start": result["start"], "end": str(m.month.iloc[-1]),
         "months": result["months"], "k": result["k"], "gamma": result["gamma"],
         "reference_k": reference_k(result["k"]),
-        "provisional": (reference_k(result["k"]), result["gamma"]) == (50, 1),
         "nonoptimal": int((~m.optimal).sum()),
         "net": r, "benchmark": b, "ending": ending, "benchmark_ending": benchmark,
         "te": te if math.isfinite(te) else None,
@@ -362,7 +362,6 @@ function display(r){
   result=r;$("results").classList.remove("hidden");
   $("model").textContent=r.model;$("period").textContent=r.start+" – "+r.end+" | "+r.months+" months | K ≤ "+r.k+" | γ = "+r.gamma+" | Calibration reference K = "+r.reference_k;
   const warnings=[];if(r.fallback)warnings.push("Solver fallback: "+r.sid+" completed the entire path after an eligible strategy failed. "+r.fallback);
-  if(r.provisional)warnings.push("Provisional calibration: one competing reference strategy did not complete.");
   if(r.nonoptimal)warnings.push(r.nonoptimal+" monthly solutions were feasible but not certified optimal.");
   $("warnings").textContent=warnings.join(" ");$("warnings").classList.toggle("hidden",!warnings.length);
   for(const id of ["metrics","costs","goalMetrics"])$(id).replaceChildren();
