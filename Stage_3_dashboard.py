@@ -57,8 +57,10 @@ def solver_lock():
 
 
 def reference_k(k):
-    # Select the nearest calibrated profile; the solver still receives the exact hard cap.
-    return min(K_VALUES, key=lambda reference: abs(reference - k))
+    # Only calibrated bond limits are supported; no interpolation.
+    if k not in K_VALUES:
+        raise ValueError("Maximum bond quantity must be 10, 25, or 50.")
+    return k
 
 
 def settings_for(sid, gamma):
@@ -299,8 +301,10 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <h2>Configure your portfolio</h2>
 <form id="form">
 <label for="capital">Initial capital (USD)</label><input id="capital" type="text" inputmode="decimal" value="100000" required>
-<label for="k">Maximum bond quantity — <strong id="kValue">25</strong> bonds</label>
-<input id="k" type="range" min="1" max="50" step="1" value="25">
+<label>Maximum bond quantity</label><div class="radio" role="group" aria-label="Maximum bond quantity">
+<label><input type="radio" name="k" value="10"><span>10 bonds</span></label>
+<label><input type="radio" name="k" value="25" checked><span>25 bonds</span></label>
+<label><input type="radio" name="k" value="50"><span>50 bonds</span></label></div>
 <label>Investor risk aversion</label><div class="radio">
 <label><input type="radio" name="risk" value="0.1"><span>Low</span></label>
 <label><input type="radio" name="risk" value="1" checked><span>Medium</span></label>
@@ -326,7 +330,6 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <script>
 const $=id=>document.getElementById(id), cash=x=>x.toLocaleString("en-US",{style:"currency",currency:"USD"}), pct=x=>x===null?"N/A":(100*x).toFixed(2)+"%", pp=x=>(x>=0?"+":"")+(100*x).toFixed(2)+" pp";
 let result=null, polling=false;
-$("k").addEventListener("input",()=>{$("kValue").textContent=$("k").value});
 function metric(parent,title,value,note=""){
   const box=document.createElement("div");box.className="metric";
   for(const [tag,text] of [["small",title],["strong",value],["small",note]]){const el=document.createElement(tag);el.textContent=text;box.append(el)}
@@ -386,7 +389,7 @@ async function poll(){
 }
 $("form").addEventListener("submit",async e=>{
   e.preventDefault();if(polling||$("run").disabled)return;const raw=$("capital").value.replace(/,/g,"").trim();
-  const capital=Number(raw),k=Number($("k").value),gamma=Number(document.querySelector('input[name="risk"]:checked').value),goal=Number($("goal").value)/100,months=Number($("months").value);
+  const capital=Number(raw),k=Number(document.querySelector('input[name="k"]:checked').value),gamma=Number(document.querySelector('input[name="risk"]:checked').value),goal=Number($("goal").value)/100,months=Number($("months").value);
   if(!raw||!Number.isFinite(capital)||capital<=0||!Number.isFinite(goal)||goal<=-1||!Number.isSafeInteger(months)||months<1){status("Enter positive finite capital, an annual return above -100%, and a positive integer horizon.",0,true);return}
   busy(true);result=null;$("results").classList.add("hidden");status("Loading bond history and forecasts",0);
   try{const res=await fetch("/api/run",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({capital,k,gamma,goal,months})});const j=await res.json();if(!res.ok&&res.status!==409)throw Error(j.error||"Could not start optimization.");await poll()}
@@ -464,7 +467,7 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError("Invalid request.")
             p = json.loads(self.rfile.read(size))
             k, gamma, capital, months, goal = (p[x] for x in ("k", "gamma", "capital", "months", "goal"))
-            if (type(k) is not int or not 1 <= k <= 50 or
+            if (type(k) is not int or k not in K_VALUES or
                     type(months) is not int or months < 1 or
                     type(gamma) not in (int, float) or gamma not in GAMMA_VALUES or
                     type(capital) not in (int, float) or not math.isfinite(capital) or capital <= 0 or
