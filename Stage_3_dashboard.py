@@ -18,24 +18,28 @@ MODELS = {
     "S1": ("random_walk", 1, (("turnover_multiplier", 10),)),
     "S2": ("direct", 1, (("turnover_multiplier", 5), ("krd_tolerance", 0.5))),
     "S3": ("constant", 3, (("turnover_multiplier", 10), ("krd_tolerance", 0.5))),
-    "S4": ("constant", 3, (("uncertainty_scale", 0.5), ("turnover_multiplier", 5))),
-    "S5": ("random_walk", 3, (("turnover_multiplier", 10), ("krd_tolerance", 0.5))),
 }
 MODEL_NAMES = {
     "S1": "Single-period | Random walk",
     "S2": "Single-period | Direct elastic net",
     "S3": "Multi-period | Balanced constant forecast",
-    "S4": "Multi-period | Return-oriented constant forecast",
-    "S5": "Multi-period | Random walk",
 }
 K_VALUES = (10, 25, 50)
 GAMMA_VALUES = (0.1, 1, 10, 100)
-# Part D: maximize net utility among completed paths with annualized net TE <= 1.30%.
+# Experimental Part D rescreen: S1-S3 only, completed paths with annualized net TE <= 1.30%.
 SELECTION = {
-    0.1: {10: "S2", 25: "S3", 50: "S5"},
-    1: {10: "S2", 25: "S3", 50: "S5"},
-    10: {10: "S2", 25: "S5", 50: "S2"},
+    0.1: {10: "S2", 25: "S3", 50: "S2"},
+    1: {10: "S2", 25: "S3", 50: "S2"},
+    10: {10: "S2", 25: "S2", 50: "S2"},
     100: {10: "S2", 25: "S3", 50: "S1"},
+}
+# Remaining historically eligible models in descending Part D utility order.
+# Fallbacks are for solver failure only, never selected using realized future returns.
+ALTERNATIVES = {
+    0.1: {10: ("S1",), 25: ("S2", "S1"), 50: ("S1",)},
+    1: {10: ("S1",), 25: ("S2", "S1"), 50: ("S1",)},
+    10: {10: ("S1",), 25: ("S1",), 50: ()},
+    100: {10: ("S3",), 25: ("S2",), 50: ("S3", "S2")},
 }
 
 # Preserve training history from 2016; begin investment decisions in December 2019.
@@ -217,16 +221,18 @@ def evaluate_goal(k, gamma, capital, months, goal, progress):
             if months > available:
                 raise ValueError(f"Only {available} consecutive investment months are available "
                                  f"({start + 1} through {end + 1}). Shorten the horizon.")
-            sid, fallback = primary, None
-            try:
-                monthly, holdings = run_path(data, sid, k, gamma, capital, start, months, progress)
-            except OptimizationFailure as exc:
-                # Preserve the existing whole-path fallback, but do not retry S5 as itself.
-                if primary == "S5":
-                    raise
-                sid, fallback = "S5", str(exc)
-                progress.progress(0.0, text="Primary solver failed; restarting from cash with S5")
-                monthly, holdings = run_path(data, sid, k, gamma, capital, start, months, progress)
+            failures = []
+            for sid in (primary, *ALTERNATIVES[gamma][reference_k(k)]):
+                if failures:
+                    progress.progress(0.0, text=f"Solver failed; restarting from cash with {sid}")
+                try:
+                    monthly, holdings = run_path(data, sid, k, gamma, capital, start, months, progress)
+                    break
+                except OptimizationFailure as exc:
+                    failures.append(f"{sid}: {exc}")
+            else:
+                raise OptimizationFailure("All eligible strategies failed: " + "; ".join(failures))
+            fallback = "; ".join(failures) if failures else None
         return dict(monthly=monthly, holdings=holdings, sid=sid, primary=primary,
                     fallback=fallback, capital=capital, target=target, goal=goal,
                     k=k, gamma=gamma, months=months, start=str(start + 1))
@@ -255,7 +261,7 @@ def result_payload(result):
         "start": result["start"], "end": str(m.month.iloc[-1]),
         "months": result["months"], "k": result["k"], "gamma": result["gamma"],
         "reference_k": reference_k(result["k"]),
-        "provisional": (reference_k(result["k"]), result["gamma"]) in {(10, 1), (50, 1)},
+        "provisional": (reference_k(result["k"]), result["gamma"]) == (50, 1),
         "nonoptimal": int((~m.optimal).sum()),
         "net": r, "benchmark": b, "ending": ending, "benchmark_ending": benchmark,
         "te": te if math.isfinite(te) else None,
@@ -355,7 +361,7 @@ function showHoldings(){
 function display(r){
   result=r;$("results").classList.remove("hidden");
   $("model").textContent=r.model;$("period").textContent=r.start+" – "+r.end+" | "+r.months+" months | K ≤ "+r.k+" | γ = "+r.gamma+" | Calibration reference K = "+r.reference_k;
-  const warnings=[];if(r.fallback)warnings.push("Primary "+r.primary+" failed; S5 completed the entire path as the existing solver fallback (not necessarily eligible under the historical 1.30% screen). "+r.fallback);
+  const warnings=[];if(r.fallback)warnings.push("Solver fallback: "+r.sid+" completed the entire path after an eligible strategy failed. "+r.fallback);
   if(r.provisional)warnings.push("Provisional calibration: one competing reference strategy did not complete.");
   if(r.nonoptimal)warnings.push(r.nonoptimal+" monthly solutions were feasible but not certified optimal.");
   $("warnings").textContent=warnings.join(" ");$("warnings").classList.toggle("hidden",!warnings.length);
