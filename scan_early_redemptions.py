@@ -837,6 +837,20 @@ EARLY_REDEMPTIONS = {
     '767201AQ9': ('2018-04-19', 102.789),  # Rio Tinto Finance (USA) Limited; issuer/SEC-confirmed settlement and consideration (20 April 2018, EX-99.23); historical FINRA record unavailable
     '76720AAC0': ('2018-04-19', 102.490),  # Rio Tinto Finance (USA) plc; issuer/SEC-confirmed settlement and consideration (20 April 2018, EX-99.23); historical FINRA record unavailable
     '76720AAF3': ('2018-04-19', 100.115),  # Rio Tinto Finance (USA) plc; issuer/SEC-confirmed settlement and consideration (20 April 2018, EX-99.23); also user-confirmed via FINRA
+    '912920AM7': ('2018-09-30', 100),  # user-confirmed redemption, 2018-09 month-end proxy (exact day not supplied)
+    '92276MAW5': ('2018-09-30', 100),  # user-confirmed redemption, 2018-09 month-end proxy (exact day not supplied)
+    '637417AD8': ('2018-10-31', 106.08),  # user-confirmed redemption, 2018-10 month-end proxy (exact day not supplied)
+    '790849AJ2': ('2018-10-31', 100),  # St Jude Medical Inc; user-confirmed redemption, 2018-10 month-end proxy (exact day not supplied)
+    '553794AB4': ('2018-11-30', 100),  # user-confirmed redemption, 2018-11 month-end proxy (exact day not supplied)
+    '40414LAF6': ('2018-11-30', 100),  # HCP Inc / Healthpeak Properties; user-confirmed redemption, 2018-11 month-end proxy (exact day not supplied)
+    '651229AP1': ('2018-11-30', 100),  # Newell Brands Inc; user-confirmed redemption, 2018-11 month-end proxy (exact day not supplied)
+    '25746UCA5': ('2018-12-31', 100),  # Dominion Energy Inc; user-confirmed redemption, 2018-12 month-end proxy (exact day not supplied)
+    '25746UCB3': ('2018-12-31', 100),  # Dominion Energy Inc; user-confirmed redemption, 2018-12 month-end proxy (exact day not supplied)
+    '68235PAD0': ('2018-12-31', 100),  # ONE Gas Inc; user-confirmed redemption, 2018-12 month-end proxy (exact day not supplied)
+    '10112RAQ7': ('2018-12-31', 102.28),  # user-confirmed redemption, 2018-12 month-end proxy (exact day not supplied)
+    '55336VAC4': ('2018-12-31', 100),  # MPLX LP; user-confirmed redemption, 2018-12 month-end proxy (exact day not supplied); earlier review flagged potential security classification discrepancy
+    '615369AD7': ('2019-01-31', 100),  # Moody's Corp; user-confirmed redemption, 2019-01 month-end proxy (exact day not supplied)
+    '500255AR5': ('2019-01-31', 100),  # Kohl's Corp; user-confirmed redemption, 2019-01 month-end proxy (exact day not supplied); earlier public-record review suggested subsequent holdings, verify discrepancy
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -1410,6 +1424,67 @@ NOT_REDEEMED_EARLY = {
     '577081AZ5': 'Issuer unverified - ineligible per manual audit (historical FINRA record unavailable)',
     '629568AT3': 'Issuer unverified - ineligible per manual audit (historical FINRA record unavailable)',
     '65473QAR4': 'Issuer unverified - ineligible per manual audit (historical FINRA record unavailable)',
+    '65473QAV5': 'NiSource Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '709629AM1': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '91913YAN0': 'Valero Energy Corp - ineligible per manual audit (not selected as confirmed redemption)',
+    '92343VBC7': 'Verizon Communications Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '92343VCN2': 'Verizon Communications Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '92857WAS9': 'Vodafone Group PLC - ineligible per manual audit (not selected as confirmed redemption)',
+    '06849RAF9': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '40414LAD1': 'HCP Inc / Healthpeak Properties - ineligible per manual audit (not selected as confirmed redemption)',
+    '489170AD2': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '502413AY3': 'L3 Technologies Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '724479AH3': 'Pitney Bowes Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '136375BT8': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '59156RAT5': 'MetLife Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '343412AB8': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '454889AN6': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '74348TAN2': 'Prospect Capital Corp - ineligible per manual audit (not selected as confirmed redemption)',
+    '776696AC0': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '837004BY5': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '837004CC2': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '887317AF2': 'Time Warner Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '002824AW0': 'Abbott Laboratories - ineligible per manual audit (not selected as confirmed redemption)',
+    '002824AZ3': 'Abbott Laboratories - ineligible per manual audit (not selected as confirmed redemption)',
+    '120568AT7': 'Bunge Ltd - ineligible per manual audit (not selected as confirmed redemption)',
+    '845437BK7': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '884903BG9': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '001055AN2': 'Aflac Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '05541TAF8': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '210518CS3': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '219350AS4': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '277432AH3': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '31428XAR7': 'FedEx Corp - ineligible per manual audit (not selected as confirmed redemption)',
+    '92343VCB8': 'Verizon Communications Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '00206RAR3': 'AT&T Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '25746UBL2': 'Dominion Energy Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '260543BX0': 'Dow Chemical Co - ineligible per manual audit (not selected as confirmed redemption)',
+    '279158AB5': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '361448AR4': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '44266RAC1': 'Issuer unverified - ineligible per manual audit (not selected as confirmed redemption)',
+    '589331AN7': 'Merck & Co Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '98372PAG3': 'XL Capital / XLIT - ineligible per manual audit (not selected as confirmed redemption)',
+    '98372PAM0': 'XL Capital / XLIT - ineligible per manual audit (not selected as confirmed redemption)',
+    '559080AE6': 'Magellan Midstream Partners LP - ineligible per manual audit (not selected as confirmed redemption)',
+    '694308GE1': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GJ0': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GM3': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GQ4': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GS0': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GT8': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GV3': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GW1': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GY7': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308GZ4': 'Pacific Gas & Electric Co - ineligible per manual audit (redemption date not supplied; bankruptcy-period exit)',
+    '694308HA8': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HB6': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HC4': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HD2': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HE0': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HF7': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HG5': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HH3': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HK6': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
 }
 
 
