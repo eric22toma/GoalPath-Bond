@@ -851,6 +851,10 @@ EARLY_REDEMPTIONS = {
     '55336VAC4': ('2018-12-31', 100),  # MPLX LP; user-confirmed redemption, 2018-12 month-end proxy (exact day not supplied); earlier review flagged potential security classification discrepancy
     '615369AD7': ('2019-01-31', 100),  # Moody's Corp; user-confirmed redemption, 2019-01 month-end proxy (exact day not supplied)
     '500255AR5': ('2019-01-31', 100),  # Kohl's Corp; user-confirmed redemption, 2019-01 month-end proxy (exact day not supplied); earlier public-record review suggested subsequent holdings, verify discrepancy
+    '790849AM5': ('2019-02-28', 100),  # St Jude Medical Inc; user-confirmed redemption, 2019-02 month-end proxy (exact day not supplied)
+    '842587CL9': ('2019-02-28', 100),  # Southern Co; user-confirmed redemption, 2019-02 month-end proxy (exact day not supplied)
+    '552081AG6': ('2019-02-28', 100),  # LyondellBasell; user-confirmed redemption, 2019-02 month-end proxy (exact day not supplied)
+    '124857AL7': ('2019-03-31', 100),  # CBS Corp; user-confirmed redemption, 2019-03 month-end proxy (exact day not supplied)
 }
 
 # Other reviewed bonds not confirmed as early redemptions.
@@ -1485,6 +1489,11 @@ NOT_REDEEMED_EARLY = {
     '694308HG5': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
     '694308HH3': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
     '694308HK6': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HL4': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HM2': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '694308HN0': 'Pacific Gas & Electric Co - ineligible per manual audit (bankruptcy-period exit)',
+    '00751YAA4': 'Advance Auto Parts Inc - ineligible per manual audit (not selected as confirmed redemption)',
+    '101137AP2': 'Boston Scientific Corp - ineligible per manual audit (not selected as confirmed redemption)',
 }
 
 
