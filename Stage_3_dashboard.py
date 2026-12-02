@@ -57,8 +57,8 @@ def solver_lock():
 
 
 def reference_k(k):
-    # Bucket only for model selection; the solver receives the actual hard cap.
-    return 50 if k == 50 else 25 if k >= 25 else 10
+    # Select the nearest calibrated profile; the solver still receives the exact hard cap.
+    return min(K_VALUES, key=lambda reference: abs(reference - k))
 
 
 def settings_for(sid, gamma):
