@@ -325,9 +325,9 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <label><input type="radio" name="risk" value="10"><span>High</span></label>
 <label><input type="radio" name="risk" value="100"><span>Very high</span></label></div>
 <div class="grid"><div><label for="goal">Desired annualized return (%)</label><input id="goal" type="number" step="any" required></div>
-<div><label for="months">Investment horizon (months, max. 72)</label><input id="months" type="number" min="1" max="72" step="1" required disabled aria-describedby="horizonLimit"><small id="horizonLimit" class="note" aria-live="polite">Checking available investment months…</small></div></div>
+<div><label for="months">Investment horizon (months, max. 72)</label><input id="months" type="number" min="1" max="72" step="1" required></div></div>
 <p class="note">Historical data from 2016; first investment decision in December 2019 (first realized return January 2020), through the latest available 2025 forecast and return data.</p>
-<button id="run" type="submit" disabled>Evaluate my goal</button></form>
+<button id="run" type="submit">Evaluate my goal</button></form>
 <div id="status" class="hidden" aria-live="polite"><p id="statusText" class="notice"></p><progress id="progress" max="1" value="0"></progress></div>
 <section id="results" class="hidden"><hr><p class="note">Automatically selected configuration</p><h2 id="model"></h2><p id="period" class="note"></p><p id="warnings" class="notice warn hidden"></p>
 <div class="grid" id="metrics"></div>
@@ -342,7 +342,8 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 </section></main>
 <script>
 const $=id=>document.getElementById(id), cash=x=>x.toLocaleString("en-US",{style:"currency",currency:"USD"}), pct=x=>x===null?"N/A":(100*x).toFixed(2)+"%", pp=x=>(x>=0?"+":"")+(100*x).toFixed(2)+" pp";
-let result=null, polling=false, maxMonths=null;
+let result=null, polling=false;
+const maxMonths=72;
 function metric(parent,title,value,note=""){
   const box=document.createElement("div");box.className="metric";
   for(const [tag,text] of [["small",title],["strong",value],["small",note]]){const el=document.createElement(tag);el.textContent=text;box.append(el)}
@@ -402,17 +403,7 @@ function display(r){
 }
 $("holdMonth").addEventListener("change",showHoldings);window.addEventListener("resize",drawChart);
 function status(text,progress,error=false){$("status").classList.remove("hidden");$("statusText").textContent=text;$("statusText").className="notice"+(error?" warn":"");$("progress").classList.toggle("hidden",error);$("progress").value=progress}
-function busy(on){$("run").disabled=on||maxMonths===null;for(const el of $("form").querySelectorAll("input"))el.disabled=on;$("months").disabled=on||maxMonths===null}
-async function loadHorizonLimit(){
-  try{
-    const res=await fetch("/api/window",{cache:"no-store"}), j=await res.json();
-    if(!res.ok||!Number.isSafeInteger(j.max_months)||j.max_months<1)throw Error(j.error||"Historical investment window unavailable.");
-    maxMonths=Math.min(72,j.max_months);$("months").max=String(maxMonths);
-    $("horizonLimit").textContent="Available horizon: 1–"+maxMonths+" months ("+j.start+" to "+j.end+").";
-    busy(false);
-  }catch(e){$("horizonLimit").textContent="Unable to determine the investment horizon: "+e.message;status("Unable to load historical data. Restart or refresh the dashboard after checking the input files.",0,true);}
-}
-loadHorizonLimit();
+function busy(on){$("run").disabled=on;for(const el of $("form").querySelectorAll("input"))el.disabled=on}
 async function poll(){
   if(polling)return;polling=true;busy(true);
   try{while(true){const res=await fetch("/api/status",{cache:"no-store"});if(!res.ok)throw Error("Cannot read optimization status.");const j=await res.json();
@@ -425,7 +416,7 @@ async function poll(){
 $("form").addEventListener("submit",async e=>{
   e.preventDefault();if(polling||$("run").disabled)return;const raw=$("capital").value.replace(/,/g,"").trim();
   const capital=Number(raw),k=Number(document.querySelector('input[name="k"]:checked').value),gamma=Number(document.querySelector('input[name="risk"]:checked').value),goal=Number($("goal").value)/100,months=Number($("months").value);
-  if(!raw||!$("goal").value.trim()||!$("months").value.trim()||!Number.isFinite(capital)||capital<=0||!Number.isFinite(goal)||goal<=-1||!Number.isSafeInteger(months)||months<1||maxMonths===null||months>maxMonths){status("Enter positive finite capital, an annual return above -100%, and a whole-number horizon from 1 to "+maxMonths+" months.",0,true);return}
+  if(!raw||!$("goal").value.trim()||!$("months").value.trim()||!Number.isFinite(capital)||capital<=0||!Number.isFinite(goal)||goal<=-1||!Number.isSafeInteger(months)||months<1||months>maxMonths){status("Enter positive finite capital, an annual return above -100%, and a whole-number horizon from 1 to "+maxMonths+" months.",0,true);return}
   busy(true);result=null;$("results").classList.add("hidden");status("Loading bond history and forecasts",0);
   try{const res=await fetch("/api/run",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({capital,k,gamma,goal,months})});const j=await res.json();if(!res.ok&&res.status!==409)throw Error(j.error||"Could not start optimization.");await poll()}
   catch(e){status(e.message,0,true);busy(false)}
