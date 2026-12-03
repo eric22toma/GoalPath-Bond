@@ -298,7 +298,7 @@ progress{width:100%;accent-color:#008b83;height:16px}.notice{padding:12px 15px;b
 .warn{background:#fff4e1;color:#814700}.good{background:#e5f5eb;color:#146038}.hidden{display:none}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .bar{height:16px;border-radius:6px;background:#edf0f2;overflow:hidden;margin:7px 0}.fill{height:100%;border-radius:6px;background:#008b83}
-#benchBar{background:#8595ad}#chart{width:100%;height:250px;display:block;margin:12px 0}
+#benchBar{background:#8595ad}#chart{width:100%;height:360px;display:block;margin:16px 0 8px}
 details{margin:20px 0}summary{cursor:pointer;font-weight:650}.tablewrap{overflow:auto;max-height:420px;margin-top:12px}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;border-bottom:1px solid #e1e5e7;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{position:sticky;top:0;background:#fff}
 @media(max-width:600px){main{margin:0;padding:16px;border:0;border-radius:0}.metric strong{font-size:20px}header{padding:18px}}
@@ -327,8 +327,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <div class="row"><span>GoalPath-Bond</span><strong id="portReturn"></strong></div><div class="bar"><div class="fill" id="portBar"></div></div><p id="portEnd" class="note"></p>
 <div class="row"><span>Benchmark proxy</span><strong id="benchReturn"></strong></div><div class="bar"><div class="fill" id="benchBar"></div></div><p id="benchEnd" class="note"></p>
 <canvas id="chart" role="img" aria-label="Portfolio and benchmark wealth over the investment period"></canvas>
-<p class="note"><span style="color:#008b83">● GoalPath-Bond</span> &nbsp; <span style="color:#8595ad">● Benchmark</span></p>
-<div class="grid" id="costs"></div>
+<p class="note"><span style="color:#008b83">● GoalPath-Bond</span> &nbsp; <span style="color:#526581">– – Benchmark</span></p>
 <h2>Investment goal</h2><div class="grid" id="goalMetrics"></div><p id="verdict" class="notice"></p>
 <details><summary>Monthly portfolio holdings</summary><label for="holdMonth">Investment month</label><select id="holdMonth"></select><div class="tablewrap"><table><thead><tr><th>CUSIP</th><th>Weight (%)</th><th>Allocation (USD)</th><th>Realized return (%)</th></tr></thead><tbody id="holdings"></tbody></table></div></details>
 <p class="note">Fresh monthly solves using point-in-time forecast inputs and historical returns. This is a retrospective demonstration, not future returns or actual trades. Strategy selection was calibrated on later historical data; this is not an independent out-of-sample test. Bond amounts are continuous-dollar allocations, not executable lots.</p>
@@ -343,14 +342,28 @@ function metric(parent,title,value,note=""){
 }
 function drawChart(){
   if(!result)return;const c=$("chart"),dpr=window.devicePixelRatio||1,W=c.clientWidth,H=c.clientHeight;
-  if(!W||!H)return;c.width=W*dpr;c.height=H*dpr;const ctx=c.getContext("2d");ctx.scale(dpr,dpr);
-  const rows=result.wealth,L=Math.min(115,W*.3),R=12,T=15,B=30,vals=rows.flatMap(r=>r.slice(1));
-  let lo=Math.min(...vals),hi=Math.max(...vals),pad=(hi-lo||Math.max(Math.abs(hi),1)*.1)*.12;lo-=pad;hi+=pad;
+  if(!W||!H)return;c.width=Math.round(W*dpr);c.height=Math.round(H*dpr);
+  const ctx=c.getContext("2d");ctx.scale(c.width/W,c.height/H);
+  const rows=result.wealth, L=W<500?84:106,R=20,T=18,B=53,vals=rows.flatMap(r=>r.slice(1));
+  const min=Math.min(...vals),max=Math.max(...vals),span=max-min||Math.max(Math.abs(max)*.1,1);
+  const rawStep=span/5,power=Math.pow(10,Math.floor(Math.log10(rawStep)));
+  const step=([1,2,2.5,5,10].find(n=>n*power>=rawStep)||10)*power;
+  let lo=Math.floor((min-span*.04)/step)*step,hi=Math.ceil((max+span*.04)/step)*step;
+  lo=Math.max(0,lo);if(hi<=lo)hi=lo+step;
   const x=i=>L+(W-L-R)*i/(rows.length-1),y=v=>T+(H-T-B)*(hi-v)/(hi-lo);
-  ctx.font="11px system-ui";ctx.fillStyle="#627078";ctx.strokeStyle="#e0e5e7";ctx.lineWidth=1;
-  for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4,yy=y(v);ctx.beginPath();ctx.moveTo(L,yy);ctx.lineTo(W-R,yy);ctx.stroke();ctx.textAlign="right";ctx.fillText(cash(v),L-7,yy+4,L-10)}
-  ctx.textAlign="center";const ticks=[0,Math.floor((rows.length-1)/2),rows.length-1];for(const i of new Set(ticks)){ctx.fillText(rows[i][0],Math.max(24,Math.min(W-24,x(i))),H-8)}
-  for(const [j,color] of [[1,"#008b83"],[2,"#8595ad"]]){ctx.beginPath();ctx.lineWidth=2.5;ctx.strokeStyle=color;rows.forEach((r,i)=>i?ctx.lineTo(x(i),y(r[j])):ctx.moveTo(x(i),y(r[j])));ctx.stroke()}
+  const axisCash=v=>v.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:step<1?Math.min(8,Math.ceil(-Math.log10(step))+1):0});
+  ctx.font="12px system-ui";ctx.fillStyle="#354653";ctx.strokeStyle="#dce3e8";ctx.lineWidth=1;
+  for(let i=0;i<=20;i++){const v=lo+i*step;if(v>hi+step*.001)break;const yy=y(v);ctx.beginPath();ctx.moveTo(L,yy);ctx.lineTo(W-R,yy);ctx.stroke();ctx.textAlign="right";ctx.fillText(axisCash(v),L-9,yy+4,L-13)}
+  ctx.strokeStyle="#aab7c1";ctx.beginPath();ctx.moveTo(L,T);ctx.lineTo(L,H-B);ctx.lineTo(W-R,H-B);ctx.stroke();
+  const count=Math.min(rows.length, W<500?3:7);
+  const ticks=Array.from({length:count},(_,i)=>Math.round(i*(rows.length-1)/(count-1)));
+  ctx.textAlign="center";for(const i of new Set(ticks)){const xx=x(i);ctx.beginPath();ctx.moveTo(xx,H-B);ctx.lineTo(xx,H-B+5);ctx.stroke();ctx.fillText(rows[i][0],Math.max(28,Math.min(W-28,xx)),H-B+21)}
+  ctx.font="600 12px system-ui";ctx.fillText("Investment month",L+(W-L-R)/2,H-8);
+  for(const [j,color,dash] of [[2,"#526581",[7,4]],[1,"#007c73",[]]]){
+    ctx.beginPath();ctx.lineWidth=3;ctx.strokeStyle=color;ctx.setLineDash(dash);ctx.lineJoin="round";ctx.lineCap="round";
+    rows.forEach((r,i)=>i?ctx.lineTo(x(i),y(r[j])):ctx.moveTo(x(i),y(r[j])));ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle=color;ctx.beginPath();ctx.arc(x(rows.length-1),y(rows[rows.length-1][j]),3.5,0,Math.PI*2);ctx.fill();
+  }
 }
 function showHoldings(){
   const tbody=$("holdings");tbody.replaceChildren();if(!result)return;
@@ -364,16 +377,15 @@ function display(r){
   const warnings=[];if(r.fallback)warnings.push("Solver fallback: "+r.sid+" completed the entire path after an eligible strategy failed. "+r.fallback);
   if(r.nonoptimal)warnings.push(r.nonoptimal+" monthly solutions were feasible but not certified optimal.");
   $("warnings").textContent=warnings.join(" ");$("warnings").classList.toggle("hidden",!warnings.length);
-  for(const id of ["metrics","costs","goalMetrics"])$(id).replaceChildren();
+  for(const id of ["metrics","goalMetrics"])$(id).replaceChildren();
   metric("metrics","Net cumulative return",pct(r.net),pp(r.net-r.benchmark)+" vs benchmark");
   metric("metrics","Annualized net tracking error",pct(r.te),"Benchmark-relative risk");
-  metric("metrics","Ending portfolio value",cash(r.ending));metric("metrics","Annualized net utility",pct(r.utility));
+  metric("metrics","Ending portfolio value",cash(r.ending));metric("metrics","Total transaction costs",cash(r.fees));
   $("portReturn").textContent=pct(r.net);$("benchReturn").textContent=pct(r.benchmark);
   $("portEnd").textContent="Ending value: "+cash(r.ending);$("benchEnd").textContent="Ending value: "+cash(r.benchmark_ending);
   const max=Math.max(Math.abs(r.net),Math.abs(r.benchmark),1e-12);
   $("portBar").style.width=(100*Math.abs(r.net)/max)+"%";$("benchBar").style.width=(100*Math.abs(r.benchmark)/max)+"%";
   $("portBar").style.background=r.net<0?"#b66c57":"#008b83";$("benchBar").style.background=r.benchmark<0?"#b66c57":"#8595ad";
-  metric("costs","Total transaction costs",cash(r.fees));metric("costs","Average effective holdings",r.effective.toFixed(2));
   metric("goalMetrics","Target terminal wealth",cash(r.target));metric("goalMetrics","Realized annualized return",pct(r.annualized),pp(r.annualized-r.goal)+" vs target");
   const met=r.ending>=r.target;$("verdict").className="notice "+(met?"good":"warn");
   $("verdict").textContent=met?"Goal met in this historical investment: "+cash(r.ending-r.target)+" above target.":"Goal not met: "+cash(r.target-r.ending)+" below target. Try a different risk aversion or bond limit, or revise the return target/horizon. A change does not guarantee a better result.";
