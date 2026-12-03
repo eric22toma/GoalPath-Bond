@@ -26,6 +26,7 @@ MODEL_NAMES = {
 }
 K_VALUES = (10, 25, 50)
 GAMMA_VALUES = (0.1, 1, 10, 100)
+MAX_INVESTMENT_MONTHS = 72
 # Final Part D calibration: 36/36 paths completed, 26 eligible at annualized net TE <= 1.30%.
 # Source: D_revised_conservative_selection/Stage_2_selection_matrix.csv.
 SELECTION = {
@@ -225,7 +226,7 @@ def evaluate_goal(k, gamma, capital, months, goal, progress):
         with solver_lock():
             data = load_engine_data()
             start, end = available_investment_window()
-            available = end.ordinal - start.ordinal + 1
+            available = min(MAX_INVESTMENT_MONTHS, end.ordinal - start.ordinal + 1)
             if months > available:
                 raise ValueError(f"Only {available} consecutive investment months are available "
                                  f"({start + 1} through {end + 1}). Shorten the horizon.")
@@ -324,7 +325,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <label><input type="radio" name="risk" value="10"><span>High</span></label>
 <label><input type="radio" name="risk" value="100"><span>Very high</span></label></div>
 <div class="grid"><div><label for="goal">Desired annualized return (%)</label><input id="goal" type="number" step="any" required></div>
-<div><label for="months">Investment horizon (months)</label><input id="months" type="number" min="1" step="1" required disabled aria-describedby="horizonLimit"><small id="horizonLimit" class="note" aria-live="polite">Checking available investment months…</small></div></div>
+<div><label for="months">Investment horizon (months, max. 72)</label><input id="months" type="number" min="1" max="72" step="1" required disabled aria-describedby="horizonLimit"><small id="horizonLimit" class="note" aria-live="polite">Checking available investment months…</small></div></div>
 <p class="note">Historical data from 2016; first investment decision in December 2019 (first realized return January 2020), through the latest available 2025 forecast and return data.</p>
 <button id="run" type="submit" disabled>Evaluate my goal</button></form>
 <div id="status" class="hidden" aria-live="polite"><p id="statusText" class="notice"></p><progress id="progress" max="1" value="0"></progress></div>
@@ -406,7 +407,7 @@ async function loadHorizonLimit(){
   try{
     const res=await fetch("/api/window",{cache:"no-store"}), j=await res.json();
     if(!res.ok||!Number.isSafeInteger(j.max_months)||j.max_months<1)throw Error(j.error||"Historical investment window unavailable.");
-    maxMonths=j.max_months;$("months").max=String(maxMonths);
+    maxMonths=Math.min(72,j.max_months);$("months").max=String(maxMonths);
     $("horizonLimit").textContent="Available horizon: 1–"+maxMonths+" months ("+j.start+" to "+j.end+").";
     busy(false);
   }catch(e){$("horizonLimit").textContent="Unable to determine the investment horizon: "+e.message;status("Unable to load historical data. Restart or refresh the dashboard after checking the input files.",0,true);}
@@ -483,8 +484,9 @@ class Handler(BaseHTTPRequestHandler):
         elif self.path == "/api/window":
             try:
                 start, end = available_investment_window()
-                self.send_json(200, {"max_months": end.ordinal - start.ordinal + 1,
-                                     "start": str(start + 1), "end": str(end + 1)})
+                max_months = min(MAX_INVESTMENT_MONTHS, end.ordinal - start.ordinal + 1)
+                self.send_json(200, {"max_months": max_months,
+                                     "start": str(start + 1), "end": str(start + max_months)})
             except Exception as exc:
                 self.send_json(500, {"error": str(exc)})
         elif self.path == "/api/status":
@@ -509,7 +511,7 @@ class Handler(BaseHTTPRequestHandler):
             p = json.loads(self.rfile.read(size))
             k, gamma, capital, months, goal = (p[x] for x in ("k", "gamma", "capital", "months", "goal"))
             if (type(k) is not int or k not in K_VALUES or
-                    type(months) is not int or months < 1 or
+                    type(months) is not int or not 1 <= months <= MAX_INVESTMENT_MONTHS or
                     type(gamma) not in (int, float) or gamma not in GAMMA_VALUES or
                     type(capital) not in (int, float) or not math.isfinite(capital) or capital <= 0 or
                     type(goal) not in (int, float) or not math.isfinite(goal) or goal <= -1):
