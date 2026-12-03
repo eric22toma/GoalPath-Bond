@@ -334,11 +334,11 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <h2>Portfolio vs. benchmark</h2>
 <div class="row"><span>GoalPath-Bond</span><strong id="portReturn"></strong></div><div class="bar"><div class="fill" id="portBar"></div></div><p id="portEnd" class="note"></p>
 <div class="row"><span>Benchmark proxy</span><strong id="benchReturn"></strong></div><div class="bar"><div class="fill" id="benchBar"></div></div><p id="benchEnd" class="note"></p>
-<canvas id="chart" role="img" aria-label="Portfolio and benchmark wealth over the investment period"></canvas>
+<svg id="chart" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portfolio and benchmark wealth over the investment period"></svg>
 <p class="note"><span style="color:#008b83">● GoalPath-Bond</span> &nbsp; <span style="color:#526581">– – Benchmark</span></p>
 <h2>Investment goal</h2><div class="grid" id="goalMetrics"></div><p id="verdict" class="notice"></p>
 <details><summary>Monthly portfolio holdings</summary><label for="holdMonth">Investment month</label><select id="holdMonth"></select><div class="tablewrap"><table><thead><tr><th>CUSIP</th><th>Weight (%)</th><th>Allocation (USD)</th><th>Realized return (%)</th></tr></thead><tbody id="holdings"></tbody></table></div></details>
-<p class="note">Fresh monthly solves using point-in-time forecast inputs and historical returns. This is a retrospective demonstration, not future returns or actual trades. Strategy selection was calibrated on later historical data; this is not an independent out-of-sample test. Bond amounts are continuous-dollar allocations, not executable lots.</p>
+<p class="note">Historical simulation, not a forecast or independent out-of-sample test.</p>
 </section></main>
 <script>
 const $=id=>document.getElementById(id), cash=x=>x.toLocaleString("en-US",{style:"currency",currency:"USD"}), pct=x=>x===null?"N/A":(100*x).toFixed(2)+"%", pp=x=>(x>=0?"+":"")+(100*x).toFixed(2)+" pp";
@@ -350,28 +350,44 @@ function metric(parent,title,value,note=""){
   $(parent).append(box);
 }
 function drawChart(){
-  if(!result)return;const c=$("chart"),dpr=window.devicePixelRatio||1,W=c.clientWidth,H=c.clientHeight;
-  if(!W||!H)return;c.width=Math.round(W*dpr);c.height=Math.round(H*dpr);
-  const ctx=c.getContext("2d");ctx.scale(c.width/W,c.height/H);
-  const rows=result.wealth, L=W<500?84:106,R=20,T=18,B=53,vals=rows.flatMap(r=>r.slice(1));
+  if(!result)return;
+  const chart=$("chart"),W=chart.clientWidth,H=chart.clientHeight;
+  if(!W||!H)return;
+  chart.setAttribute("viewBox","0 0 "+W+" "+H);
+  chart.replaceChildren();
+  const svg=(tag,attrs,text)=>{
+    const el=document.createElementNS("http://www.w3.org/2000/svg",tag);
+    for(const [key,value] of Object.entries(attrs))el.setAttribute(key,String(value));
+    if(text!==undefined)el.textContent=text;
+    chart.append(el);return el;
+  };
+  const rows=result.wealth, L=W<500?88:108,R=22,T=18,B=57,vals=rows.flatMap(r=>r.slice(1));
   const min=Math.min(...vals),max=Math.max(...vals),span=max-min||Math.max(Math.abs(max)*.1,1);
   const rawStep=span/5,power=Math.pow(10,Math.floor(Math.log10(rawStep)));
   const step=([1,2,2.5,5,10].find(n=>n*power>=rawStep)||10)*power;
-  let lo=Math.floor((min-span*.04)/step)*step,hi=Math.ceil((max+span*.04)/step)*step;
-  lo=Math.max(0,lo);if(hi<=lo)hi=lo+step;
+  let lo=Math.max(0,Math.floor((min-span*.04)/step)*step),hi=Math.ceil((max+span*.04)/step)*step;
+  if(hi<=lo)hi=lo+step;
   const x=i=>L+(W-L-R)*i/(rows.length-1),y=v=>T+(H-T-B)*(hi-v)/(hi-lo);
   const axisCash=v=>v.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:step<1?Math.min(8,Math.ceil(-Math.log10(step))+1):0});
-  ctx.font="12px system-ui";ctx.fillStyle="#354653";ctx.strokeStyle="#dce3e8";ctx.lineWidth=1;
-  for(let i=0;i<=20;i++){const v=lo+i*step;if(v>hi+step*.001)break;const yy=y(v);ctx.beginPath();ctx.moveTo(L,yy);ctx.lineTo(W-R,yy);ctx.stroke();ctx.textAlign="right";ctx.fillText(axisCash(v),L-9,yy+4,L-13)}
-  ctx.strokeStyle="#aab7c1";ctx.beginPath();ctx.moveTo(L,T);ctx.lineTo(L,H-B);ctx.lineTo(W-R,H-B);ctx.stroke();
-  const count=Math.min(rows.length, W<500?3:7);
+  const label={"font-family":"system-ui, sans-serif","font-size":W<500?12:14,fill:"#354653"};
+  for(let i=0;i<=20;i++){
+    const v=lo+i*step;if(v>hi+step*.001)break;
+    const yy=y(v);
+    svg("line",{x1:L,y1:yy,x2:W-R,y2:yy,stroke:"#dce3e8","stroke-width":1});
+    svg("text",{...label,x:L-10,y:yy,"text-anchor":"end","dominant-baseline":"middle"},axisCash(v));
+  }
+  svg("path",{d:"M "+L+" "+T+" V "+(H-B)+" H "+(W-R),fill:"none",stroke:"#aab7c1","stroke-width":1.2});
+  const count=Math.min(rows.length,W<500?3:7);
   const ticks=Array.from({length:count},(_,i)=>Math.round(i*(rows.length-1)/(count-1)));
-  ctx.textAlign="center";for(const i of new Set(ticks)){const xx=x(i);ctx.beginPath();ctx.moveTo(xx,H-B);ctx.lineTo(xx,H-B+5);ctx.stroke();ctx.fillText(rows[i][0],Math.max(28,Math.min(W-28,xx)),H-B+21)}
-  ctx.font="600 12px system-ui";ctx.fillText("Investment month",L+(W-L-R)/2,H-8);
-  for(const [j,color,dash] of [[2,"#526581",[7,4]],[1,"#007c73",[]]]){
-    ctx.beginPath();ctx.lineWidth=3;ctx.strokeStyle=color;ctx.setLineDash(dash);ctx.lineJoin="round";ctx.lineCap="round";
-    rows.forEach((r,i)=>i?ctx.lineTo(x(i),y(r[j])):ctx.moveTo(x(i),y(r[j])));ctx.stroke();ctx.setLineDash([]);
-    ctx.fillStyle=color;ctx.beginPath();ctx.arc(x(rows.length-1),y(rows[rows.length-1][j]),3.5,0,Math.PI*2);ctx.fill();
+  for(const i of new Set(ticks)){
+    const xx=x(i);
+    svg("line",{x1:xx,y1:H-B,x2:xx,y2:H-B+5,stroke:"#aab7c1"});
+    svg("text",{...label,x:xx,y:H-B+24,"text-anchor":i===rows.length-1?"end":"middle"},rows[i][0]);
+  }
+  svg("text",{...label,x:L+(W-L-R)/2,y:H-8,"text-anchor":"middle","font-weight":600},"Investment month");
+  for(const [j,color,dash] of [[2,"#526581","7 5"],[1,"#007c73","none"]]){
+    svg("polyline",{points:rows.map((r,i)=>x(i)+","+y(r[j])).join(" "),fill:"none",stroke:color,"stroke-width":3,"stroke-dasharray":dash,"stroke-linejoin":"round","stroke-linecap":"round","vector-effect":"non-scaling-stroke"});
+    svg("circle",{cx:x(rows.length-1),cy:y(rows[rows.length-1][j]),r:3.5,fill:color});
   }
 }
 function showHoldings(){
