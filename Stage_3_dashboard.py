@@ -26,7 +26,7 @@ MODEL_NAMES = {
 }
 K_VALUES = (10, 25, 50)
 GAMMA_VALUES = (0.1, 1, 10, 100)
-MAX_INVESTMENT_MONTHS = 72
+MAX_INVESTMENT_MONTHS = 70
 # Final Part D calibration: 36/36 paths completed, 26 eligible at annualized net TE <= 1.30%.
 # Source: D_revised_conservative_selection/Stage_2_selection_matrix.csv.
 SELECTION = {
@@ -325,7 +325,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <label><input type="radio" name="risk" value="10"><span>High</span></label>
 <label><input type="radio" name="risk" value="100"><span>Very high</span></label></div>
 <div class="grid"><div><label for="goal">Desired annualized return (%)</label><input id="goal" type="number" step="any" required></div>
-<div><label for="months">Investment horizon (months, max. 72)</label><input id="months" type="number" min="1" max="72" step="1" required></div></div>
+<div><label for="months">Investment horizon (months, max. 70)</label><input id="months" type="number" min="1" max="70" step="1" required></div></div>
 <p class="note">Historical data from 2016; first investment decision in December 2019 (first realized return January 2020), through the latest available 2025 forecast and return data.</p>
 <button id="run" type="submit">Evaluate my goal</button></form>
 <div id="status" class="hidden" aria-live="polite"><p id="statusText" class="notice"></p><progress id="progress" max="1" value="0"></progress></div>
@@ -343,7 +343,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;borde
 <script>
 const $=id=>document.getElementById(id), cash=x=>x.toLocaleString("en-US",{style:"currency",currency:"USD"}), pct=x=>x===null?"N/A":(100*x).toFixed(2)+"%", pp=x=>(x>=0?"+":"")+(100*x).toFixed(2)+" pp";
 let result=null, polling=false;
-const maxMonths=72;
+const maxMonths=70;
 function metric(parent,title,value,note=""){
   const box=document.createElement("div");box.className="metric";
   for(const [tag,text] of [["small",title],["strong",value],["small",note]]){const el=document.createElement(tag);el.textContent=text;box.append(el)}
