@@ -1,5 +1,4 @@
 """GoalPath-Bond | Stage 3 investor implementation.
-
 Run: python Stage_3_dashboard.py
 Historical-market demonstration: fresh monthly optimization, not archived
 portfolio outcomes or future-market scenario generation.
