@@ -2,9 +2,7 @@
 
 Run `RUN_GOALPATH_BOND.py` from the repository root to execute the project:
 
-```bash
-python RUN_GOALPATH_BOND.py
-```
+```bash python RUN_GOALPATH_BOND.py ```
 
 The investor dashboard opens in your browser.
 
